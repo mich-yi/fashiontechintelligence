@@ -1,0 +1,4135 @@
+[
+  {
+    "slug": "in-the-ai-era-is-your-brand-part-of-the-answer",
+    "titleEn": "In the AI Era, Is Your Brand Part of the Answer?",
+    "titleKo": "AI 시대, 당신의 브랜드는 답변 속에 있습니까?",
+    "category": "AI & Future",
+    "publishedAt": "2026-08-04",
+    "readingTimeMinutes": 8,
+    "featuredImage": "someone shopping for clothes.png",
+    "excerptEn": "As generative AI reshapes how consumers discover products, brands must optimize not for search rankings, but for the answers AI gives.",
+    "excerptKo": "생성형 AI가 소비자의 상품 발견 방식을 바꾸면서, 브랜드는 검색 순위가 아니라 AI가 내놓는 답변을 위해 최적화해야 한다.",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "aaeaf992f3f6",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "aaeaf992f3f6s",
+            "text": "The shift from search to answers",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "83c8cadf04e0",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "83c8cadf04e0s",
+            "text": "Just three and a half years after ChatGPT's arrival, the pace of change has been so rapid that it feels like we've entered a different era. I worked as a merchandiser when Fashionplus launched in 2000. Back then, online shopping meant slowly browsing products by clicking through menus one level at a time. Even seemingly minor questions — such as whether a two-level navigation structure (\"Brand > Jackets\") was more user-friendly than a three-level hierarchy (\"Brand > Apparel > Jackets\") — were the subject of serious consulting discussions.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "185b7ae13583",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "185b7ae13583s",
+            "text": "As the internet evolved through the era of webzines and online communities, brands built trust through content and user experience. Then came the search era, when consumers stopped navigating menus and began typing keywords into search bars instead. In response, brands focused on Search Engine Optimization (SEO) to improve their visibility in search results.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9d39a5045dcd",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9d39a5045dcds",
+            "text": "Today, with the rise of generative AI, the consumer journey is undergoing yet another transformation. Nowhere is this shift more evident than in the fashion industry. Consumers ask highly specific, contextual questions such as, \"Can you recommend running shoes for this season?\" \"Which brands are known for gorpcore?\" \"What clothes should I pack for a trip to Vietnam?\" or \"Can you recommend blouses that flatter the midsection?\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "fe54dc1d52c6",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "fe54dc1d52c6s",
+            "text": "\"Competitive advantage no longer depends solely on whether consumers can find your brand — it depends on whether your brand appears in AI-generated answers.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "24ec997559bc",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "24ec997559bcs",
+            "text": "Why GEO is the new SEO",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "3605aacd0109",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "3605aacd0109s",
+            "text": "In this new environment, the brands recommended by AI increasingly influence purchasing decisions. Competitive advantage no longer depends solely on whether consumers can find your brand — it depends on whether your brand appears in AI-generated answers. The priority is no longer just Search Engine Optimization (SEO), but ensuring that generative AI understands your brand. This is the foundation of Generative Engine Optimization (GEO).",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "20651d171ac9",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "20651d171ac9s",
+            "text": "Building an AI-ready website",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "13aca3753538",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "13aca3753538s",
+            "text": "So where should fashion e-commerce platforms begin if they want to become AI-ready websites? The first step is allowing AI crawlers to access the site through the robots.txt file and providing the data they need to interpret the brand. An llm.txt file should contain information such as the brand's identity, URLs for new product releases, FAQs, and sizing information. Product information should also be structured using the Schema.org standard.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e182601e8011",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e182601e8011s",
+            "text": "Rather than limiting metadata to SKUs and prices, brands should organize information in a format AI can easily interpret, including style looks, TPO (Time, Place, Occasion), body-type recommendations, style preferences, seasonal suitability, and fabric functionality. For standardized product attributes, brands can reference Google Merchant Center specifications, incorporate them into their databases, and embed them within HTML. Ultimately, the key is data architecture.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "57c9fcc04dcc",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "57c9fcc04dccs",
+            "text": "Automating brand intelligence",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "068f7c547603",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "068f7c547603s",
+            "text": "Much of this process can be automated using generative AI infrastructure. By building on a foundation model (general-purpose large language model) and training it with a company's proprietary unstructured data, businesses can create customized AI models tailored to their brands.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "745fcf0d776d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "745fcf0d776ds",
+            "text": "A Retrieval-Augmented Generation (RAG) agent can then retrieve relevant information from the database to generate brand-specific product pages, while simultaneously converting the content into structured data that AI crawlers can immediately parse and understand. Consider a customer searching for \"a flowy resort dress with a feminine silhouette.\" A RAG agent could automatically retrieve product attributes from the database — such as Material: Linen, TPO: Travel Wear, Silhouette: H-Line, and Fit: Loose Fit — populate the corresponding Schema.org fields, and generate customer-facing product descriptions at the same time.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9b3d6009f8e1",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9b3d6009f8e1s",
+            "text": "With a well-designed database and a customized AI model, brands can simultaneously automate website content creation and build AI-friendly product information. As these models learn from hundreds of thousands of product records, they can automatically generate product detail pages tailored to a brand's identity while optimizing descriptions so that key product attributes naturally surface in AI-generated recommendations.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "3d95698a85f1",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "3d95698a85f1s",
+            "text": "\"The online store of the future will no longer be merely an e-commerce website.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5093328718ef",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5093328718efs",
+            "text": "The AI-native storefront",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "1d44265a3cd4",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "1d44265a3cd4s",
+            "text": "The online store of the future will no longer be merely an e-commerce website. It must become an AI-friendly platform that AI systems can read, understand, and recommend before consumers ever visit it.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "31531fab995e",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "31531fab995es",
+            "text": "In the AI era, branding can no longer rely solely on compelling imagery or emotionally resonant copywriting. Competitive advantage will increasingly depend on the quality and structure of the data that AI can understand. Brands must translate their identity into structured data and standardized attributes, then present that information in formats optimized for AI consumption.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9f207693adc9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9f207693adc9s",
+            "text": "The future is one in which AI understands and recommends brands before customers discover them. To ensure your brand becomes part of AI-generated answers, now is the time to evaluate your data. Well-prepared data will be the foundation of brand competitiveness in the age of AI.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "6b26fb287c05",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "6b26fb287c05s",
+            "text": "검색에서 답변으로의 전환",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "8036d277a6ac",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8036d277a6acs",
+            "text": "챗 GPT가 등장한지 불과 3년반 만에 세상은 격세지감을 느낄 만큼 빠르게 변했다. 필자는 2000년 패션 플러스(Fashionplus) 런칭 당시 MD로 일했는데, 그때는 메뉴를 하나씩 클릭하며 상품을 천천히 둘러보던 시대였다. \"메뉴 단계는 3단계(브랜드>의류>재킷)보다 2단계(브랜드>재킷)가 더 편리하다\". 지금 보면 사소한 주제로도 진지한 컨설팅을 받곤 했다. 이후 웹진(Webzine)과 커뮤니티 시대를 거치며 브랜드는 콘텐츠와 사용자 경험을 통해 신뢰를 쌓았고, 검색 시대가 열리자 소비자는 메뉴 탐색 대신 검색 창에 키워드를 입력하기 시작했다. 브랜드 역시 검색 상위 노출을 위해 SEO(Search Engine Optimization)에 집중했다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b690191b0125",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b690191b0125s",
+            "text": "이제 생성형 AI 시대와 함께 소비자 여정은 다시 한번 바뀌고 있다. 패션 업계에서 이 변화는 특히 극적이다. 소비자는 \"이번 시즌 러닝화 추천해줘\", \"고프코어 브랜드 알려줘\", \"베트남 여행할때 입기 좋은 옷 추천해줘\", \"뱃살 커버되는 블라우스 알려줘\" 처럼 아주 구체적인 상황을 질문한다. 결국 AI가 어떤 브랜드를 추천하느냐가 구매를 좌우하게 되는 시대, 즉 'AI의 답변 안에 내 브랜드가 등장하느냐'가 경쟁력이 된 것이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "690d5a1b4eb0",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "690d5a1b4eb0s",
+            "text": "\"결국 AI가 어떤 브랜드를 추천하느냐가 구매를 좌우하게 되는 시대, 즉 'AI의 답변 안에 내 브랜드가 등장하느냐'가 경쟁력이 된 것이다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "fa5c69d91ac0",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "fa5c69d91ac0s",
+            "text": "새로운 SEO, GEO",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "dd22b858860e",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "dd22b858860es",
+            "text": "이제 중요한 것은 검색 엔진 최적화(SEO)를 넘어 생성형 AI가 브랜드를 이해하도록 만드는 것이다. 이를 위한 전략이 바로 GEO (Generative Engine Optimization, 생성형 엔진 최적화)이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "41d866ab6440",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "41d866ab6440s",
+            "text": "AI 대응 웹사이트 구축",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b8a2bfa0b8e3",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b8a2bfa0b8e3s",
+            "text": "그렇다면 패션 온라인 몰을 AI 친화적 사이트로 바꾸려면 무엇부터 해야 할까? 우선 robots.txt에서 AI 크롤러의 접근을 허용하고 AI가 읽어갈 데이터를 제공해야 한다. llm.txt 에는 브랜드 정체성, 신상품 주소, FAQ, 사이즈 정보 등을 담는다. 또한, 상품 정보는 schema.org 형식으로 구조화해야 한다. 단순히 SKU와 가격뿐 아니라 Look, TPO(Time, Place, Occasion), 체형 정보, 취향(스타일 무드), 계절감, 소재 기능성까지 AI가 이해하기 쉬운 방식으로 정리해야 한다. 표준 속성이 궁금하다면, Google Merchant Center의 Attribute 정보를 참고해 DB에 반영하고 HTML에 삽입하면 된다. 결국 핵심은 데이터 설계이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e8946a4523f0",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e8946a4523f0s",
+            "text": "브랜드 인텔리전스 자동화",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "ba0e657378c9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "ba0e657378c9s",
+            "text": "이 과정은 생성형 AI 인프라를 활용해 자동화할 수 있다. 범용 LLM (Foundation Model) 위에 기업이 보유한 비정형 데이터를 학습시키면 브랜드 맞춤형 모델(Customized model)을 구축할 수 있다. 여기에 RAG (Retrieval-Augmented Generation) 에이전트가 DB에서 필요한 데이터를 검색해 브랜드에 맞는 상품 상세 페이지를 생성하고, AI 크롤러가 즉시 파싱할 수 있는 구조화 데이터로 변환해 웹페이지에 반영한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "ab9e7ad28b1d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "ab9e7ad28b1ds",
+            "text": "예를 들어, \"여리여리한 핏의 휴양지 원피스\"를 찾는 고객의 요청이 들어왔다고 가정해 보자. RAG 에이전트는 DB에서 속성값을 가져와 '소재: 린넨', 'TPO: 트래블 웨어', '실루엣: H라인', '핏: 루즈핏' 과 같은 정보를 schema.org에 자동 입력하고, 고객이 읽을 상품의 상세 페이지 콘텐츠까지 함께 생성한다. 이처럼 잘 설계된 DB와 맞춤형 모델은 웹사이트 콘텐츠 생산과 AI 친화적인 상품정보 구성을 동시에 가능하게 한다. 나아가 수십만 개의 상품 데이터를 학습한 모델은 브랜드에 맞는 상품 상세페이지를 자동생성하고, 핵심 키워드가 AI 답변 속에 자연스럽게 녹아 들도록 문구까지 최적화할 수 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bd3545c1a939",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bd3545c1a939s",
+            "text": "\"결국 미래의 쇼핑몰은 단순한 전자상거래 사이트가 아니라, AI가 먼저 읽고 이해하며 추천하는 AI 친화형 웹사이트가 되어야 한다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a61e94482feb",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a61e94482febs",
+            "text": "AI 네이티브 스토어",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e3206b33b5ad",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e3206b33b5ads",
+            "text": "결국 미래의 쇼핑몰은 단순한 전자상거래 사이트가 아니라, AI가 먼저 읽고 이해하며 추천하는 AI 친화형 웹사이트가 되어야 한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a51e23ef6f02",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a51e23ef6f02s",
+            "text": "결국 AI 시대 브랜딩은 더이상 화려한 이미지나 감성적인 카피만으로 완성되지 않는다. 핵심은 AI 가 이해할 수 있는 잘 정리된 '데이터'의 종류와 품질에 달려있다. 브랜드의 정체성을 데이터와 속성값으로 구조화하고, AI가 읽기 쉬운 형태로 웹사이트에 담아야 한다. 앞으로는 고객보다 먼저 AI가 브랜드를 이해하고 추천하는 시대가 열린다. 우리 브랜드가 AI의 답변 속에 등장할 수 있도록 지금부터 데이터를 점검해야 한다. 준비된 데이터만이 AI 시대 브랜드 경쟁력의 출발점이 될 것이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "Consumers increasingly discover and vet fashion brands through conversational AI, not just a search bar.",
+    "heroCaptionKo": "소비자는 이제 검색창뿐 아니라 대화형 AI를 통해 패션 브랜드를 발견하고 비교하는 경우가 점점 늘고 있다.",
+    "referencesEn": [
+      "1. Schema.org — structured data vocabulary for e-commerce product markup.",
+      "2. Google Merchant Center — product attribute specification reference."
+    ],
+    "referencesKo": [
+      "1. Schema.org — 이커머스 상품 마크업을 위한 구조화 데이터 어휘.",
+      "2. 구글 머천트 센터 — 상품 속성 규격 참고 자료."
+    ]
+  },
+  {
+    "slug": "voice-first-speech-ai-stt-fashion-design",
+    "titleEn": "Voice-First: How Speech AI and STT Are Transforming Fashion Design",
+    "titleKo": "보이스 퍼스트: 음성 AI와 STT가 바꾸는 패션 디자인",
+    "category": "Big Data & ML",
+    "publishedAt": "2026-08-03",
+    "readingTimeMinutes": 7,
+    "featuredImage": "fashion designer doing a fitting.png",
+    "excerptEn": "The greatest productivity gains in fashion may come not from images, but from speech — and from teaching AI to listen.",
+    "excerptKo": "패션 산업의 가장 큰 생산성 향상은 이미지가 아니라 음성에서, 그리고 더 잘 듣는 AI에서 나올 수 있다.",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "1c5bb785bb7c",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "1c5bb785bb7cs",
+            "text": "The meeting-minutes problem",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "484b8b9ad8da",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "484b8b9ad8das",
+            "text": "\"Who's going to take the meeting minutes?\" For many professionals, it's an all-too-familiar question. Today, many professionals simply record meetings using Naver Clova Note, where AI automatically converts speech into text, summarizes the key points, and generates meeting minutes. Tasks that once required hours of replaying recordings and manually transcribing conversations can now be completed in just minutes.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a9ed616c208b",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a9ed616c208bs",
+            "text": "But is Speech-to-Text (STT) technology useful only for documenting meetings? Far from it. In healthcare, it is already being used to automatically generate clinical records. In the fashion industry, it is evolving into a productivity tool that can generate designers' fitting feedback and technical specifications in real time.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5406874cc2db",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5406874cc2dbs",
+            "text": "When discussing the era of generative AI, most people think first of AI-generated advertising images or digital catalogs. Yet the greatest productivity gains in fashion may come not from images, but from speech. Every day, designers, technical designers, and production managers exchange countless verbal instructions and discussions. The moment those conversations are transformed into digital data, repetitive documentation and communication bottlenecks can be eliminated, paving the way for AI-powered workflow automation.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "cfa259c062b1",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cfa259c062b1s",
+            "text": "From healthcare to the fitting room",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "fc3ea29fb870",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "fc3ea29fb870s",
+            "text": "This vision is already becoming reality in healthcare. Oracle and NVIDIA have introduced an AI-powered voice system that transcribes physicians' spoken notes in real time, accurately recognizes medical terminology, and automatically stores the information in Electronic Health Record (EHR) systems. Previously, clinicians had to create EHR documentation after patient consultations using voice memos or handwritten notes. Now, documentation happens simultaneously with patient care.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f9d209664a55",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f9d209664a55s",
+            "text": "At the core of this system is NVIDIA Riva, a GPU-accelerated speech AI development platform that improves speech recognition accuracy by learning specialized medical terminology. Running on Oracle Cloud Infrastructure (OCI) Kubernetes environments, it delivers reliable performance.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "230ccf3137f8",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "230ccf3137f8s",
+            "text": "\"AI has moved beyond simple transcription by understanding industry-specific terminology and business processes, enabling meaningful workflow automation.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "8dad3d81491a",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8dad3d81491as",
+            "text": "How Voice-First AI works",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f1dca718533c",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f1dca718533cs",
+            "text": "The significance of this technology extends well beyond basic speech transcription. During speech recognition, NVIDIA Riva removes background noise, accounts for accents and unique pronunciation, and converts spoken language into highly accurate text. Its language models then resolve homonyms by selecting the words and sentences that best fit the surrounding context. Translation models can also be incorporated into the workflow.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "6e2842410c9e",
+        "_seedImageFile": "Figure-1-Medical-Transcription.avif",
+        "caption": "Fig. 1 — Each stage of the ASR pipeline can be independently customized, from keyword boosting at intake to inverse text normalization on output. Source: NVIDIA Riva documentation."
+      },
+      {
+        "_type": "block",
+        "_key": "71776562f525",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "71776562f525s",
+            "text": "Fashion's documentation bottleneck",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "70eb95397046",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "70eb95397046s",
+            "text": "The fashion industry is well-positioned to adopt the same approach. Today, design reviews, sample revisions, Tech Pack creation, and communication with manufacturing partners still rely heavily on unstructured channels such as phone calls, messaging platforms, and email. For example, a designer may say, \"Please lower the neckline by 1.5 cm,\" or \"Increase the pant hem width by 1 cm.\" In many cases, a technical designer must manually enter these revisions into the Tech Pack or relay them verbally to others.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "623def73090d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "623def73090ds",
+            "text": "If revision requests are omitted or incorrectly documented, mistakes can propagate through the Tech Pack, resulting in costly rework, production delays, and unnecessary sample development — ultimately increasing both lead times and operating costs.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c5a2ef8eb8e5",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c5a2ef8eb8e5s",
+            "text": "What it means for Tech Packs",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f9d1fb0f0354",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f9d1fb0f0354s",
+            "text": "This is precisely where Voice-First AI comes into play. Speech AI trained on fashion-specific terminology can transcribe a designer's spoken instructions in real time while automatically categorizing revisions by pattern, size, and garment component. Vision AI can then analyze photographs of revised garment areas and insert them into the appropriate sections of the Tech Pack. Once the designer completes the final review through a human-in-the-loop process, the updated Tech Pack can be automatically distributed across the PLM system, material teams, pattern makers, production management, and sewing factories.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c4cbd7d5f9c9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c4cbd7d5f9c9s",
+            "text": "The ultimate value of this transformation is not reducing headcount — it is eliminating waiting time. The fashion industry's biggest bottlenecks stem from unstructured tacit knowledge, fragmented data, and repetitive documentation. By combining Speech-to-Text technology with AI, these workflows can be automated end to end. As a result, fashion designers are freed to focus on what matters most: creative design work.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9054784ec937",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9054784ec937s",
+            "text": "In the Voice-First era, speech becomes documentation, documentation becomes data, and the future of fashion innovation may depend not on AI that draws better, but on AI that listens better.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "9042e985f259",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9042e985f259s",
+            "text": "회의록을 넘어서",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e504de3e861a",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e504de3e861as",
+            "text": "\"중요한 회의인데 회의록은 누가 작성하지?\" 직장인이라면 한 번쯤 해본 고민이다. 실제로 많은 사람들이 네이버 클로바노트를 이용해 회의를 녹음한 뒤 AI가 음성을 텍스트로 변환하고 핵심 내용을 자동 요약해 회의록을 작성한다. 기존에는 녹음 파일을 다시 들으며 몇 시간 걸리던 녹취가 이제는 몇분 안에 끝난다. 그렇다면 이러한 STT (Speech-to-Text) 기술은 회의록 작성에만 활용될까? 의료 현장에서는 진료 기록을 자동 작성하고, 패션 산업에서는 디자이너의 피팅 피드백과 작업지시서를 실시간으로 생성하는 생산성 혁신으로 진화하고 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "ab7c6c737d0d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "ab7c6c737d0ds",
+            "text": "생성형 AI 시대를 이야기할 때 많은 사람들은 광고 이미지 생성이나 디지털 카탈로그를 먼저 떠올린다. 그러나 패션 산업에서 가장 큰 생산성 향상은 이미지가 아닌 '음성(Speech-to-Text)'에서 시작될 가능성이 높다. 디자이너, 테크니컬 디자이너, 생산관리자가 매일 주고 받는 수많은 대화가 디지털 데이터로 전환된는 순간, 반복적인 문서작업과 커뮤니케이션 병목이 사라지고 AI에 의한 업무 자동화가 가능해지기 때문이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e351c19cef65",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e351c19cef65s",
+            "text": "의료 분야의 선례",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bb130ec6b21d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bb130ec6b21ds",
+            "text": "이러한 가능성은 이미 의료 산업에서 현실이 되고 있다. Oracle과 Nvidia는 의료 AI료 음성 시스템을 통해 의사가 말한 내용을 AI가 실시간으로 텍스트화하고 의료 전문 용어까지 정확하게 인식해 전자 의료기록 시스템(EHR)에 자동 저장하는 구조를 선보였다. 기존에는 의료진이 진료 후 음성메모나 수기 기록을 바탕으로 다시 EHR를 작성해야 했지만, 이제는 진료와 기록이 동시에 이뤄진다. 엔비디아 Riva는 GPU 기반 음성 AI 소프트웨어 개발 플랫폼으로 의료 전문용어 학습을 통해 AI 음성 인식의 정확도를 높였으며, Oracle Cloud Infrastructure(OCI)의 쿠버네티스 환경 위에서 안정적으로 서비스를 제공한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "49f1dab2419e",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "49f1dab2419es",
+            "text": "\"중요한 점은 AI가 업계 전문 용어와 업무 흐름을 이해하면서 업무 자동화가 되었다는 점이다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "2fc0117a3ae5",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "2fc0117a3ae5s",
+            "text": "ASR 파이프라인 들여다보기",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "399d9c3001a6",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "399d9c3001a6s",
+            "text": "이 사례의 핵심은 단순한 STT가 아니다. 기술을 설명하면, 엔비디아 Riva는 음성인식 단계에서는 말소리에서 잡음을 없애고 억양, 특이한 발음을 고려해 정확한 텍스트로 잡아내고 language model을 이용해서 동음 이의어 단어 중에서 가장 문맥에 맞는 단어와 문장으로 바꿔준다. 그 이후에 번역 모델도 추가할 수 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "image",
+        "_key": "55f0ad05e789",
+        "_seedImageFile": "Figure-1-Medical-Transcription.avif",
+        "caption": "그림 1 — ASR 파이프라인의 각 단계는 입력 단계의 키워드 부스팅부터 출력 단계의 역텍스트 정규화까지 독립적으로 커스터마이징할 수 있다. 출처: NVIDIA Riva 문서."
+      },
+      {
+        "_type": "block",
+        "_key": "62f6c1c90043",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "62f6c1c90043s",
+            "text": "패션의 문서화 병목",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "d21fd72a2a53",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d21fd72a2a53s",
+            "text": "패션 산업 역시 이러한 접근이 가능하다. 현재는 디자인 검토, 샘플 수정작업, 작업 지시서(Tech Pack) 작성, 공장과의 커뮤니케이션은 대부분 전화, 메신저, 메일 등 비정형 데이터에 의존한다. 예를 들어 디자이너가 \"네크라인을 1.5cm 낮춰주세요.\" \"팬츠 밑단폭을 1cm 늘려 주세요\"라고 피팅 수정 의견을 전달하면, 테크니컬 디자이너가 이를 작업지시서에 직접 입력하거나 구두로 전달하는 경우가 많다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "cd0af026823c",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cd0af026823cs",
+            "text": "이 과정에서 소통 오류나 실수로 수정 사항이 누락되면 작업지시서 오기재로 이어지고, 결국 봉제 재작업과 납기 지연, 불필요한 샘플 제작 등 막대한 시간과 비용 손실로 이어질 수 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5ade35bb2a49",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5ade35bb2a49s",
+            "text": "테크팩 속 보이스 퍼스트 AI",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e26ac1ff26dc",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e26ac1ff26dcs",
+            "text": "이를 해결하는 것이 바로 'Voice-First AI'이다. 패션 전문용어를 학습한 음성 AI는 디자이너의 음성을 실시간으로 텍스트화하고 수정 내용을 패턴·사이즈·부위별 데이터로 자동 분류한다. 이어 비전AI는 촬영한 수정 부위 사진을 정확한 작업지시서 위치에 삽입한다. 디자이너가 최종 검토(Human-in-the-loop)를 마치면 수정된 작업지시서는 PLM 시스템과 소재실, 패턴실, 생산관리, 봉제 공장까지 자동 배포된다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a568b3856887",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a568b3856887s",
+            "text": "이러한 변화의 핵심은 사람을 줄이는 것이 아니라 대기 시간을 없애는 것이다. 패션 산업의 병목은 비정형 암묵지, 데이터 파편화와 반복적인 문서작업인데 STT와 AI는 자동화 업무 프로세스를 가능하게 한다. 이로써 패션 디자이너는 핵심 업무인 '창의적인 기획'에 집중할 수 있다. 음성은 기록이 되고 기록은 데이터가 되며, 앞으로 패션 산업의 혁신은 '잘 그리는 AI'가 아니라 '잘 듣는 AI'일지도 모른다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "Fitting-room revisions are still relayed by voice — the first mile a designer's intent has to travel.",
+    "heroCaptionKo": "피팅룸에서의 수정 지시는 여전히 말로 전달된다 — 디자이너의 의도가 이동하는 첫 구간이다.",
+    "referencesEn": [
+      "1. NVIDIA Riva — GPU-accelerated speech AI SDK documentation.",
+      "2. Oracle Cloud Infrastructure — Kubernetes deployment reference for healthcare voice AI."
+    ],
+    "referencesKo": [
+      "1. NVIDIA Riva — GPU 가속 음성 AI SDK 문서.",
+      "2. 오라클 클라우드 인프라스트럭처 — 의료용 음성 AI 쿠버네티스 배포 참고 자료."
+    ]
+  },
+  {
+    "slug": "digital-product-passports-lvmh-aura-blockchain",
+    "titleEn": "Digital Product Passports and LVMH's Aura Blockchain Consortium",
+    "titleKo": "디지털 여권과 LVMH의 아우라 블록체인 컨소시엄",
+    "category": "Sustainability & Regulation",
+    "publishedAt": "2026-05-29",
+    "readingTimeMinutes": 6,
+    "featuredImage": "customer examining a bag.png",
+    "excerptEn": "As the EU's Digital Product Passport mandate approaches, luxury brands are learning that trust must now be substantiated by data, not aura alone.",
+    "excerptKo": "EU의 디지털 제품 여권 의무화가 다가오면서, 럭셔리 브랜드는 신뢰가 더 이상 아우라만으로는 증명되지 않는다는 것을 배우고 있다.",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "96983739d7a8",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "96983739d7a8s",
+            "text": "When promises meet investigation",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bd3af4cb00b4",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bd3af4cb00b4s",
+            "text": "Do you remember the headlines claiming that a Dior handbag cost just KRW 80,000 to produce? In 2024, an Italian court investigation revealed that some luxury products from Dior, Armani, and other brands had been manufactured through labor law violations and illegal subcontracting practices. At the same time, LVMH continued to promote its LIFE 360 environmental roadmap, reaffirming its commitment to sustainability. The gap between corporate promises and operational reality, however, was enough to undermine trust across the luxury industry.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "cb2c84e1d898",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cb2c84e1d898s",
+            "text": "Consumers are asking for proof",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e82b2219cbba",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e82b2219cbbas",
+            "text": "Today's consumers are no longer easily persuaded by greenwashing. In particular, younger generations increasingly view ethical standards as a prerequisite for purchasing decisions and are far more attentive to environmental and human rights issues. What they seek is not emotional messaging, but truth backed by verifiable data.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "af9733bb1620",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "af9733bb1620s",
+            "text": "\"What they seek is not emotional messaging, but truth backed by verifiable data.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0c87bbd4cf3f",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0c87bbd4cf3fs",
+            "text": "Inside the Aura Blockchain Consortium",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "aa85a3bba639",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "aa85a3bba639s",
+            "text": "Against this backdrop, the Aura Blockchain Consortium has emerged as a significant industry initiative. Founded in 2021 by LVMH, Prada Group, and Richemont, the consortium has since expanded to include more than 50 companies, including OTB (Jil Sander, Diesel, Maison Margiela), Mercedes-Benz, Tod's, and MCM. Their commitment to blockchain serves a clear purpose: to build Digital Product Passports (DPPs) that document a product's entire lifecycle through immutable records. Today, the platform contains more than 60 million registered products and also supports digital authentication through NFT- and SBT-based technologies.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c293e492b7a7",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c293e492b7a7s",
+            "text": "Several luxury brands have already put this approach into practice. Dior's B33 sneakers, Bulgari's Serpenti bag, H. Moser & Cie's Genesis watch, and LVMH's LV Diamonds all provide blockchain-based transparency across their entire product lifecycle. More recently, MCM's Harper luggage collection joined the initiative, using data to verify its sustainability credentials. This level of transparency extends beyond regulatory compliance; it establishes the trust necessary for consumers to participate confidently in the resale economy. According to Boston Consulting Group (BCG), the global resale market is projected to reach approximately US$360 billion (around KRW 540 trillion) by 2030. Products with transparent, verifiable histories evolve beyond mere ownership to become assets within a circular economy.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c49e385e05d5",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c49e385e05d5s",
+            "text": "What the EU's 2027 mandate means",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9117c28b99e6",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9117c28b99e6s",
+            "text": "This shift extends well beyond the luxury sector and will have profound implications for Korean fashion companies. Beginning in 2027, the European Union will fully implement the Digital Product Passport (DPP) framework. In the future, simply listing fiber composition and country of origin on a garment label will no longer be sufficient. Brands will also need to provide digitally verifiable information covering raw materials, supply chains, and environmental impacts. Without this evidence, entering the European market itself may become increasingly difficult. For Korean fashion companies, this presents both a challenge and an opportunity.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "221795ee42f4",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "221795ee42f4s",
+            "text": "Many companies are rushing to adopt blockchain platforms and new IT systems. Yet the real issue is not technology — it is data. If a company cannot answer fundamental questions such as, \"Has this fabric been properly certified?\" or \"Were the workers at this factory fairly compensated?\" then no IT system, however sophisticated, can deliver meaningful business value. The priority should be integrating information scattered across ERP and PLM systems at the SKU level while collecting comprehensive data throughout the supply chain. Once this data foundation is established, companies can connect systems through APIs and adapt far more effectively to DPP requirements.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "470f7c64aa37",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "470f7c64aa37s",
+            "text": "\"The true value of luxury will no longer be defined by aura alone, but by trust that can be substantiated through data.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "601b9fa0eb98",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "601b9fa0eb98s",
+            "text": "From aura to trust",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a56a70e05560",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a56a70e05560s",
+            "text": "Ultimately, sustainability in the future of fashion will be measured not by promises, but by proof. Consumers will continue asking more difficult questions, and brands must be prepared to answer them with data. Without verifiable evidence, even a brand's identity may begin to erode. The true value of luxury will no longer be defined by aura alone, but by trust that can be substantiated through data. For the Korean fashion industry, the ability to navigate this transformation — and to remain globally competitive — will ultimately depend on data itself.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "d7136b15147c",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d7136b15147cs",
+            "text": "약속과 실사가 충돌할 때",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "4e97ed29aa59",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "4e97ed29aa59s",
+            "text": "디오르 핸드백의 원가가 8만원이라는 뉴스를 기억하는가. 2024년 이탈리아 법원의 수사 결과는 디오르와 아르마니 등 일부 럭셔리 제품이 노동법 위반과 불법 하청 구조에서 생산됐음을 드러냈다. 한편 LVMH은 'LIFE 360' 환경 전략 로드맵을 내세우며 '지속가능성'을 약속해 왔다. 그러나 선언과 현실의 간극은 럭셔리 산업 전반의 신뢰에 균열을 드러내기에 충분했다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "dc4c5b2839b8",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "dc4c5b2839b8s",
+            "text": "소비자는 증거를 요구한다",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "4060a4316ed4",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "4060a4316ed4s",
+            "text": "이제 소비자는 그린워싱(초록빛 거짓말)을 쉽게 믿지 않는다. 특히 MZ세대를 중심으로 윤리적 기준은 소비의 전제조건으로 삼고 환경과 인권 문제에 민감하게 반응하기 시작했다. 이들이 원하는 것은 감성적 메시지가 아니라 데이터로 증명된 진실이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "60be8747bfe0",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "60be8747bfe0s",
+            "text": "\"이들이 원하는 것은 감성적 메시지가 아니라 데이터로 증명된 진실이다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "6916f690d929",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "6916f690d929s",
+            "text": "아우라 블록체인 컨소시엄 들여다보기",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bb771df53427",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bb771df53427s",
+            "text": "이런 흐름속에서 '아우라 블록체인 컨소시엄(Aura Blockchain Consortium)'이 등장했다. 2021년 LVMH, 프라다 그룹, 리치몬트가 출범시킨 이 연합에는 OTB(질샌더, 디젤, 메종마르지엘라), 메르세데스-벤츠, 토즈, MCM 등 50 여개 기업이 참여하고 있다. 이들이 블록체인를 강조하는 이유는 분명하다. 기술의 불변성을 기반으로 제품의 전생애주기를 기록하는 '디지털 제품 여권(DPP)'를 구축하기 위해서다. 현재 등록된 제품 수는 6,000만 개를 넘어섰으며 NFT와 SBT 기반 디지털인증도 함께 운영되고 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f2493a5ae7d9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f2493a5ae7d9s",
+            "text": "실제로, 디오르의 B33 스니커즈, 불가리의 세르펜티 백, H.모저앤씨의 제네시스 시계, LVMH의 LV 다이아몬드는 제품의 전 과정을 블록체인 기반으로 투명하게 공개한다. 최근 합류한 MCM의 Harper 러기지 역시 지속가능성을 데이터로 인증한다. 이러한 데이터는 단순히 규제 대응을 넘어 소비자가 안심하고 거래할 수 있는 리세일(Resale) 경제의 토대가 된다. 보스톤 컨설팅 그룹(BCG)에 따르면 글로벌 리세일 시장은 2030년까지 약 3,600억달러(약 540조원) 규모로 성장할 전망이다. 투명한 이력을 가진 제품은 소유를 넘어 순환경제의 자산으로 확장된다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "8fe764dce615",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8fe764dce615s",
+            "text": "EU 2027 의무화가 의미하는 것",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5e3537b7f92a",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5e3537b7f92as",
+            "text": "이 변화는 럭셔리를 넘어 한국 패션 기업에도 영향을 미치고 있다. 2027년 유럽연합(EU)은 디지털 제품 여권(DPP)을 본격 시행할 예정이다. 앞으로는 섬유 혼용율과 원산지를 상품택에 표기하는 수준을 넘어 원재료, 공급망, 환경 영향 정보까지 디지털 데이터로 증명하지 못하면 유럽 시장 진출 자체가 어려워질수 있다. 이는 한국 패션 기업에게 위기인 동시에 새로운 기회다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f10cd4c8b02c",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f10cd4c8b02cs",
+            "text": "많은 기업들이 블록체인이나 IT 시스템 도입을 서두르고 있다. 그러나 본질은 기술이 아니라 '데이터 축적'이다. \"이 원단은 인증받았는가?\", \"이 공장의 노동자는 정당한 대가를 받았는가?\"라는 질문에 답할 수 있는 원천 데이터가 없다면 그 어떤 IT 시스템도 실질적인 의미를 갖기 어렵다. ERP와 PLM에 흩어진 정보를 SKU 단위로 통합하고, 공급망 전반의 데이터를 별도로 확보하는 것이 우선이다. 데이터가 쌓여야 API로 연결할 수 있고, DPP에도 유연하게 대응할 수 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9bcda92f7237",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9bcda92f7237s",
+            "text": "\"이제 럭셔리의 가치는 '아우라'가 아니라 '데이터로 증명되는 신뢰'에서 만들어진다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e7d4250f815a",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e7d4250f815as",
+            "text": "아우라에서 신뢰로",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "7d24c253bc3e",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "7d24c253bc3es",
+            "text": "결국 미래의 패션 산업에서 '지속가능성'은 증명의 영역이다. 소비자는 점점 더 많은 질문을 던지고, 브랜드는 데이터로 답해야 한다. 데이터로 신뢰를 줄 수 없다면 브랜드의 정체성 역시 흔들릴 수 밖에 없다. 이제 럭셔리의 가치는 '아우라'가 아니라 '데이터로 증명되는 신뢰'에서 만들어진다. 한국 패션 산업이 마주한 변화의 흐름 속에서 이를 넘어설 수 있는 경쟁력 역시 결국 데이터에 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "Verifiable provenance is becoming part of the sale itself, not an afterthought.",
+    "heroCaptionKo": "검증 가능한 출처 정보는 이제 판매 이후의 문제가 아니라 판매 그 자체의 일부가 되고 있다.",
+    "referencesEn": [
+      "1. Aura Blockchain Consortium — member and platform data.",
+      "2. Boston Consulting Group — global resale market projections.",
+      "3. European Commission — Digital Product Passport (Ecodesign for Sustainable Products Regulation)."
+    ],
+    "referencesKo": [
+      "1. 아우라 블록체인 컨소시엄 — 회원사 및 플랫폼 데이터.",
+      "2. 보스턴컨설팅그룹(BCG) — 글로벌 리세일 시장 전망.",
+      "3. 유럽연합 집행위원회 — 디지털 제품 여권(지속가능 제품 생태설계 규정)."
+    ]
+  },
+  {
+    "slug": "digital-product-passports-sustainability-solutions",
+    "titleEn": "Digital Product Passports (DPP) and Sustainability Solutions",
+    "titleKo": "DPP 시행과 지속가능 솔루션",
+    "category": "Sustainability & Regulation",
+    "publishedAt": "2026-02-26",
+    "readingTimeMinutes": 6,
+    "featuredImage": "qr code image.png",
+    "excerptEn": "As the EU's DPP framework nears, a new generation of platforms is turning fragmented supply chain data into scannable, verifiable proof.",
+    "excerptKo": "EU의 DPP 프레임워크가 다가오면서, 새로운 플랫폼들이 파편화된 공급망 데이터를 스캔 가능하고 검증 가능한 증거로 바꾸고 있다.",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "0945299be9bd",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0945299be9bds",
+            "text": "The rising barrier to Europe",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "671ccd80aded",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "671ccd80adeds",
+            "text": "The barriers to entering the European market are rising. Beginning in 2027, the European Union will fully implement the Digital Product Passport (DPP) framework. Products that fail to comply may face restrictions not only at customs but also in the European marketplace itself. Under the DPP, information such as a product's country of origin, manufacturer certifications, hazardous substance content, durability, recyclability, and carbon emissions will be transparently disclosed to consumers through QR codes and APIs.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "06df4a7d51d5",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "06df4a7d51d5s",
+            "text": "The real challenge, however, lies in integrating fragmented data across existing ERP, PLM, and SRM systems into a DPP-compliant framework while building the IT infrastructure needed for every participant in the supply chain to securely share certified information.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "3e6f2137a57d",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "3e6f2137a57ds",
+            "text": "Pillar one: scannable identity",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0a60931f7285",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0a60931f7285s",
+            "text": "The first key to implementing DPP is product identification and information accessibility. Consumers must be able to access complete product information immediately by scanning a QR code. This is where circular fashion cloud services such as Care ID, developed by Yoonhoe Co., Ltd., have gained attention. Care ID assigns a unique digital identity to every garment. Once a brand enters information such as fiber composition, manufacturing facility, and production date, the platform verifies the data and generates a globally standardized QR code.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0cf38374ddb1",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0cf38374ddb1s",
+            "text": "After scanning the code, consumers can authenticate their purchase and register themselves as the product's owner through a digital signature. This enables proof of authenticity and global traceability throughout the product's lifecycle, including future resale transactions.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9a8114f73189",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9a8114f73189s",
+            "text": "\"Consumers must be able to access complete product information immediately by scanning a QR code.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "3a58c450b24f",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "3a58c450b24fs",
+            "text": "Pillar two: AI-powered transparency",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "1575fe512d2a",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "1575fe512d2as",
+            "text": "The second pillar is AI-powered supply chain transparency. Retraced, a German supply chain transparency platform, helps fashion companies visualize supply chains extending beyond second-tier suppliers — an area that approximately 95% of brands lack visibility into. The platform enables companies to detect labor exploitation and environmental violations at the fabric, dyeing, and raw material stages of production.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "749a55c042a2",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "749a55c042a2s",
+            "text": "Supported by Oracle, Retraced was adopted by Shinwon in September 2024 and is now used by more than 150 brands, including Desigual and Victoria's Secret. It also helps companies prepare for the European Union's Corporate Sustainability Due Diligence Directive (CSDDD) by verifying that products are free from ethical compliance risks throughout the supply chain.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "87096b207535",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "87096b207535s",
+            "text": "Mapping tier three and beyond",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a9d391a69984",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a9d391a69984s",
+            "text": "Retraced's supply chain mapping process is straightforward. Brands invite their first-tier suppliers onto the platform, who in turn invite their own suppliers, extending visibility through third- and fourth-tier raw material providers. The platform visualizes the entire supply chain on an interactive map, while each supplier uploads certifications and supporting documentation.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "3e5d81985ce7",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "3e5d81985ce7s",
+            "text": "These records are stored in blockchain tables within Oracle's Autonomous Database, helping protect data integrity against tampering or alteration.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "2dc3f3aba41e",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "2dc3f3aba41es",
+            "text": "The platform's AI capabilities further strengthen supply chain governance. Instead of relying on SQL queries, users can search data using natural language. Supplier records and certification documents are vectorized and indexed, allowing AI to quickly retrieve relevant information while identifying duplicate or expired records.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "90851ccc6116",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "90851ccc6116s",
+            "text": "AI also automatically extracts information from supplier-submitted PDF documents, verifies certification validity against external databases, and generates regulatory compliance reports. In addition, geospatial analytics continuously monitor whether raw material sources are located near areas associated with deforestation or regions considered at high risk for forced labor. Rather than simply mapping the supply chain, these capabilities enable meaningful, proactive risk management.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e03f465b8345",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e03f465b8345s",
+            "text": "\"Rather than simply mapping the supply chain, these capabilities enable meaningful, proactive risk management.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a509507d9762",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a509507d9762s",
+            "text": "An opportunity, not just a mandate",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e6321225a74d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e6321225a74ds",
+            "text": "Ultimately, the fashion industry should view Digital Product Passports not merely as another regulatory requirement, but as an opportunity for digital transformation. Companies that adopt proven technology solutions while implementing API-driven integration quickly and strategically will be best positioned to compete in the DPP era beginning in 2027.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "7444b20adb96",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "7444b20adb96s",
+            "text": "높아지는 유럽 진입 장벽",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9f62f489195f",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9f62f489195fs",
+            "text": "유럽 시장의 진입의 문턱이 높아지고 있다. 2027년부터 본격 시행되는 EU의 디지털 제품 여권(Digital Product Passport, DPP)이 본격 시행되면, 이를 갖추지 못한 제품은 세관 통과는 물론 유럽내 판매 자체가 제한될 수 있다. DPP에는 제품의 원산지, 생산업체 인증서, 위험물질 포함 여부, 내구성, 재활용 가능성, 탄소 배출량 등이 QR 코드와 API를 통해 소비자에게 투명하게 공개될 전망이다. 문제는 기존 ERP와 PLM, SRM 등 분산된 데이터를 DPP 표준에 맞게 통합하고 공급망 전반에서 모든 업체가 인증정보를 투명하게 공유할 수 있는 IT 인프라를 구축해야 한다는 점이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "cd7344c52a50",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cd7344c52a50s",
+            "text": "첫 번째 축: 스캔 가능한 신원",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c69663767399",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c69663767399s",
+            "text": "DPP 구현의 첫번째 핵심은 제품 식별과 정보 접근성이다. 소비자가 QR 코드를 스캔하면 즉시 제품 정보에 접근할 수 있어야 한다. 이를 위해 윤회(주)의 'Care ID' 같은 순환패션 클라우드 서비스가 각광을 받고 있다. 'Care ID'는 옷 한벌마다 고유한 디지털 ID를 부여하는데, 브랜드가 혼용율, 제조공장, 생산날짜 등을 입력하면 이를 검증해 글로벌 표준 QR 코드를 생성한다. 소비자는 QR스캔 후 구매 인증과 개인 서명을 통해 옷의 '주인'으로 등록되어 중고거래 시 진품 보증과 글로벌 추적이 가능하다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "8dcb2cee6f14",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8dcb2cee6f14s",
+            "text": "\"소비자가 QR 코드를 스캔하면 즉시 제품 정보에 접근할 수 있어야 한다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5cd09efdd288",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5cd09efdd288s",
+            "text": "두 번째 축: AI 기반 투명성",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5e483bd506bf",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5e483bd506bfs",
+            "text": "두번째 핵심은 AI 기반 공급망 투명성 확보다. 독일의 Retraced는 패션 기업의 95%가 파악하지 못하는 2차 협력사 너머의 공급망을 가시화해 원단, 염색, 원자재 단계의 노동착취나 환경위반을 감지할 수 있다. 오라클이 지원한 이 스타트업은 2024년 9월 신원이 도입했으며, Desigual, 빅토리아 시크릿 등 150개 이상 브랜드가 사용 중이다. EU의 공급망 지속가능성 실사 지침(CSDDD)에 대비해 제품의 윤리적 결함이 없는지 검증한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "7187bfa3693a",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "7187bfa3693as",
+            "text": "3차, 4차 공급망까지 매핑하기",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9800795905fe",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9800795905fes",
+            "text": "Retraced에서 공급망 맵 구축 방식은 간단하다. 브랜드가 1차 협력 업체를 플랫폼에 초대하면 1차 업체는 2차 업체를 초대하고, 이 과정을 반복해 3-4차 원자재 업체까지 연결된다. 지도 위에 공급망을 시각화하며 각 업체는 인증서와 증빙 문서를 제출한다. 오라클의 자율운영 AI 데이터베이스내 블록체인 테이블(Table)에 기록되어 위변조를 방지한다. SQL 없이 자연어로 데이터를 검색하며, 수만 개의 공급업체 기록과 인증서를 벡터화해 저장한 후 AI로 관련 문서를 찾아낸다. 이를 통해 중복되거나 만료된 데이터를 식별한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "817e3c9fca39",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "817e3c9fca39s",
+            "text": "공급업체가 제출한 PDF 문서를 AI가 자동으로 추출해 해당 인증의 유효성을 외부기관 데이터와 대조 검증하고, 법정 준수 보고서를 자동 생성한다. 지리공간분석 기능으로 지도상에서 원재료 산지가 산림파괴지역이나 강제노동 위험지역과 인접해 있는지 실시간으로 모니터링하기도 한다. 이러한 기술은 단순히 공급망을 나열하는 수준을 넘어 실질적인 리스크 관리를 가능하게 한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "77a101b6b7de",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "77a101b6b7des",
+            "text": "\"이러한 기술은 단순히 공급망을 나열하는 수준을 넘어 실질적인 리스크 관리를 가능하게 한다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "11eb0edc7f5b",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "11eb0edc7f5bs",
+            "text": "규제가 아닌 기회",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "ef47a43b76b7",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "ef47a43b76b7s",
+            "text": "결론적으로 패션 업계는 DPP를 단순히 규제가 아닌 디지털 혁신의 기회로 인식해야 한다. 검증된 전문 솔루션을 활용하되 API 중심으로 빠르게 도입하는 기업만이 2027년 DPP 시대의 경쟁력을 확보할 수 있을 것이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "A garment tag's QR code is becoming the interface between a product and its verified history.",
+    "heroCaptionKo": "의류 태그의 QR 코드는 이제 제품과 그 검증된 이력을 연결하는 인터페이스가 되고 있다.",
+    "referencesEn": [
+      "1. Care ID — Yoonhoe Co., Ltd. circular fashion identity platform.",
+      "2. Retraced — supply chain transparency platform documentation.",
+      "3. European Commission — Digital Product Passport & Corporate Sustainability Due Diligence Directive (CSDDD)."
+    ],
+    "referencesKo": [
+      "1. 케어아이디(Care ID) — (주)윤회 순환 패션 신원 플랫폼.",
+      "2. 리트레이스드(Retraced) — 공급망 투명성 플랫폼 문서.",
+      "3. 유럽연합 집행위원회 — 디지털 제품 여권 & 기업 지속가능성 실사 지침(CSDDD)."
+    ]
+  },
+  {
+    "slug": "andar-turnaround-data-and-ai",
+    "titleEn": "The Power of Data and AI Behind Andar's Turnaround Story",
+    "titleKo": "안다르 성공 비결, 데이터와 AI의 힘",
+    "category": "Big Data & ML",
+    "publishedAt": "2025-09-05",
+    "readingTimeMinutes": 5,
+    "featuredImage": "andar.jpg",
+    "excerptEn": "Behind Andar's record-breaking revenue is a performance marketing engine built on big data, BI, and AI — not intuition.",
+    "excerptKo": "안다르의 기록적인 매출 뒤에는 직관이 아니라 빅데이터, BI, AI로 구축된 퍼포먼스 마케팅 엔진이 있다.",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "190869b9df18",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "190869b9df18s",
+            "text": "A record-breaking turnaround",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f14e1665793d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f14e1665793ds",
+            "text": "Andar's dramatic turnaround offers an important lesson for the fashion industry. Once weighed down by financial difficulties and weak performance, the Korean athleisure brand returned to profitability and significantly improved its earnings after being acquired by Eco Marketing in May 2021. In 2024, Andar posted record-breaking revenue of KRW 236.8 billion, while its operating margin rose from 9% in 2023 to 14%.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a0339020cacb",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a0339020cacbs",
+            "text": "Its success was undoubtedly driven by several strategic initiatives, including differentiated product development, category expansion, and broadening its customer base beyond women to include men and children. Yet a closer look at the post-acquisition transformation under Eco Marketing — a company renowned for performance marketing — reveals that data-driven management was at the heart of Andar's resurgence.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "54779f4cb400",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "54779f4cb400s",
+            "text": "Performance marketing at the core",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f4ddb81a75a6",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f4ddb81a75a6s",
+            "text": "The foundation of this success lies in performance marketing, demonstrating the critical role that data-driven operations, Business Intelligence (BI), and AI now play in modern retail. Performance marketing is a digital marketing model in which advertisers pay only when customers complete measurable actions such as clicking an advertisement, making a purchase, registering as a member, or downloading an app. In other words, it relies on real-time data to rigorously measure campaign effectiveness and continuously optimize social media marketing efforts.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "847b70d7b080",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "847b70d7b080s",
+            "text": "Behind Andar's success is a big data platform that made this level of performance marketing possible. Rather than simply collecting point-of-sale (POS) sales data, the company integrated and analyzed customer behavior, purchasing patterns, and product response data. These insights enabled Andar to develop products that more accurately reflected customer needs, contributing significantly to its commercial success.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "d7e3bfa37db7",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d7e3bfa37db7s",
+            "text": "\"It is no longer feasible to determine which campaigns are effective — or which customers will respond to which products — based on intuition alone.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "82abb62a11ae",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "82abb62a11aes",
+            "text": "Where BI comes in",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "54b81d9bb156",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "54b81d9bb156s",
+            "text": "Today's fashion marketing is characterized by the large-scale, repeated exposure made possible through social media. In an environment flooded with content and advertising, it is no longer feasible to determine which campaigns are effective — or which customers will respond to which products — based on intuition alone. Competitive advantage increasingly depends on data-driven decision-making: analyzing the characteristics of best-selling products, tracking customer responses in real time, and rapidly refining marketing strategies based on measurable results.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bcb0b6ae0cd2",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bcb0b6ae0cd2s",
+            "text": "This is precisely where Business Intelligence (BI) becomes essential. Data collected through big data platforms is connected to BI and analytics environments, enabling companies to determine which products should be produced in greater quantities and which marketing channels deserve greater investment. Importantly, while systems are responsible for collecting and analyzing data, people remain responsible for interpreting the insights and making final business decisions.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "8d4797f609b8",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8d4797f609b8s",
+            "text": "What AI adds",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c719a8b12839",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c719a8b12839s",
+            "text": "As the volume of real-time social media marketing data continues to grow, analyzing campaign performance, evaluating results, and determining the next course of action has become increasingly difficult for humans to manage alone. This is where AI delivers its greatest value. AI agents can analyze data to predict customer behavior and evaluate marketing performance. Combined with generative AI, they can also automatically create advertising copy and marketing content, accelerating both execution and optimization.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "d6c2e24909e0",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d6c2e24909e0s",
+            "text": "Andar's success demonstrates that fashion companies can no longer compete on creativity, trends, and intuition alone. Data-driven product planning, inventory and supply chain management, BI-powered decision-making, and real-time marketing optimization through AI agents will increasingly define competitive advantage. To respond effectively to rapidly changing markets and unpredictable consumer demand, companies must combine sophisticated data analysis with agile execution. As Andar's experience illustrates, data-driven management is no longer a strategic option — it has become an essential foundation for sustainable growth in the fashion industry.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "2f0ef8475bab",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "2f0ef8475babs",
+            "text": "\"Data-driven management is no longer a strategic option — it has become an essential foundation for sustainable growth.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "862534e85e03",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "862534e85e03s",
+            "text": "기록적인 턴어라운드",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "064a0f8c76eb",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "064a0f8c76ebs",
+            "text": "안다르의 극적인 반등은 패션 업계에 중요한 메시지를 던지고 있다. 한때 경영난과 실적 부진에 시달렸던 안다르는 2021년 5월 에코마케팅에 인수된 이후 흑자 전환과 수익성 개선에 성공했다. 2024년 매출은 2,368억원으로 역대 최고 실적을 기록했고, 영업이익률도 2023년 9%에서 14%까지 상승했다. 물론 패션 측면에서 차별화된 상품력과 카테고리 확장, 여성중심에서 남성·키즈까지 고객층을 넓힌 전략도 중요한 성공 요인이었다. 그러나 퍼포먼스 마케팅 전문기업인 에코마케팅이 인수 이후의 성과를 살펴보면, 그 중심에는 데이터 기반 경영이 있었다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c188bb74bfce",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c188bb74bfces",
+            "text": "핵심은 퍼포먼스 마케팅",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5dd6c13cd6af",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5dd6c13cd6afs",
+            "text": "그 비결은 데이터 기반의 사업 운영과 BI (Business Intelligence) 활용, 그리고 AI 도입이 얼마나 중요한지 보여주는 안다르의 '퍼포먼스 마케팅'에 있다. 퍼포먼스 마케팅은 고객이 클릭, 구매, 회원가입, 앱 다운로드 등 특정 행동을 완료했을 때만 성과 기반으로 비용을 지불하는 디지털 마케팅이다. 즉, 실시간 데이터를 기반으로 광고 성과를 철저히 측정하고 SNS 마케팅을 지속적으로 최적화하는 방식이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b21786d105c3",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b21786d105c3s",
+            "text": "안다르 성공의 이면에는 이러한 퍼포먼스 마케팅을 가능하게 한 빅데이터 플랫폼이 있다. 단순히 POS 매출 데이터를 수집하는 수준을 넘어 고객 행동, 구매 패턴, 제품 반응 데이터를 통합 분석했고 이를 바탕으로 고객의 니즈를 반영한 상품을 기획해 큰 성공을 거둘 수 있었다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "33bf18a5dac7",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "33bf18a5dac7s",
+            "text": "\"어떤 마케팅이 효과적인지, 어떤 고객이 어떤 상품에 반응하는지를 사람의 직관만으로 판단하기는 어렵다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "d7d45d39f890",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d7d45d39f890s",
+            "text": "BI가 필요한 이유",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "fcdbc2201cfa",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "fcdbc2201cfas",
+            "text": "특히, 최근 패션 마케팅은 SNS를 통한 대규모·반복 노출이 특징이다. 수많은 콘텐츠와 광고가 쏟아지는 환경에서 어떤 마케팅이 효과적인지, 어떤 고객이 어떤 상품에 반응하는지를 사람의 직관만으로 판단하기는 어렵다. 이제는 팔리는 상품의 특징을 데이터로 분석하고, 고객 반응을 실시간으로 추적해 마케팅 전략을 빠르게 수정하는 데이터 기반 의사결정이 경쟁력이 되고 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f76bde4e3bd9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f76bde4e3bd9s",
+            "text": "이러한 데이터 분석은 곧 BI (비즈니스 인텔리전스)의 영역이다. 빅데이터 플랫폼에서 수집한 데이터를 BI 분석 환경(Analytics, BI)으로 연결해 어떤 제품을 더 생산할지, 어떤 마케팅 채널에 집중할지를 결정한다. 여기서 중요한 점은 데이터의 수집과 분석은 시스템이 수행하고, 사람은 그 결과를 바탕으로 최종의사결정을 내리는 구조이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b24ff8f5b568",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b24ff8f5b568s",
+            "text": "AI가 더하는 것",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "de07c8afbae1",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "de07c8afbae1s",
+            "text": "더 나아가 실시간으로 쏟아지는 SNS 마케팅 데이터를 분석하고 성과를 평가하고 다음 액션을 제안하는 일은 사람이 감당하기 어려운 영역이다. 바로 이 지점에서 AI 의 역할이 부각된다. AI 에이전트는 데이터 분석을 통해 고객 반응을 예측하고 마케팅 성과를 분석할 뿐 아니라, 생성형 AI를 활용해 광고 문구와 콘텐츠까지 자동으로 생성할 수 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a2b02ea7aabc",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a2b02ea7aabcs",
+            "text": "안다르의 성공은 패션 업계가 더 이상 감각, 트렌드와 직관만으로 경쟁할 수 없음을 보여준다. 앞으로는 데이터 기반 상품 기획, 재고와 공급망 관리, BI 기반의 의사 결정, 그리고 AI 에이전트를 활용한 실시간 마케팅 최적화가 기업 경쟁력의 핵심이 될 것이다. 급변하는 시장과 예측 불가능한 소비자 니즈에 대응하려면 정교한 데이터 분석과 민첩한 실행력을 갖춰야 한다. 안다르가 보여준 것처럼 데이터 중심 (Data-Driven) 경영은 더이상 선택이 아니라 패션 기업이 지속적으로 성장하기 위한 필수 전략이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "2d90959841e0",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "2d90959841e0s",
+            "text": "\"데이터 기반 경영은 더 이상 전략적 선택이 아니라 지속 가능한 성장을 위한 필수 기반이 되었다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "Andar's leather goods — a brand built on performance-driven, data-informed growth. Source: andar.com",
+    "heroCaptionKo": "고객 세그먼트와 채널 성과를 함께 검토하는 팀 — 턴어라운드를 뒷받침한 대시보드다.",
+    "referencesEn": [
+      "1. Andar / Eco Marketing — 2024 revenue and operating margin figures."
+    ],
+    "referencesKo": [
+      "1. 안다르 / 에코마케팅 — 2024년 매출 및 영업이익률 데이터."
+    ]
+  },
+  {
+    "slug": "adidas-sustainability-strategy-dpp",
+    "titleEn": "Adidas: Sustainability Strategy and the Road to Digital Product Passports",
+    "titleKo": "아디다스, 친환경 정책과 DPP 구현 전략",
+    "category": "Sustainability & Regulation",
+    "publishedAt": "2026-03-27",
+    "readingTimeMinutes": 6,
+    "featuredImage": "adidas running shoes.png",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "927da1e0c965",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "927da1e0c965s",
+            "text": "From promise to proof",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "eeaae761de88",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "eeaae761de88s",
+            "text": "Beginning in 2027, the European Union's Digital Product Passport (DPP) initiative will usher in a new era in which sustainability must be demonstrated through data, not simply declared through corporate commitments. In the past, companies could promote ESG initiatives and environmental policies at the organizational level. Going forward, however, they will be expected to prove — at the individual product level — that their products are safe for both people and the environment. This shift also reflects changing consumer expectations, particularly among younger generations, who increasingly favor brands that demonstrate commitments to waste reduction, environmental stewardship, and ethical labor practices.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "361a31c1f395",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "361a31c1f395s",
+            "text": "Against this backdrop, Adidas offers a compelling example of how fashion companies can prepare for the DPP era.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5daebec10c7e",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5daebec10c7es",
+            "text": "Designing for zero waste",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bfc05fb2702d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bfc05fb2702ds",
+            "text": "One of Adidas' most notable initiatives is the Futurecraft.Loop running shoe. Manufactured from a single material — 100% recyclable thermoplastic polyurethane (TPU) — the shoe is designed without adhesives. Unlike conventional sneakers, which combine multiple materials and are difficult to recycle, Futurecraft.Loop can be ground down, melted, and remanufactured into an entirely new pair of shoes. It is, quite literally, a product designed with zero waste in mind. Similarly, Adidas' UltraBOOST Parley, made using plastic waste recovered from coastal areas, repurposes an average of 11 plastic bottles per pair.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "70baabbc8bd5",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "70baabbc8bd5s",
+            "text": "Own the Game: the digital backbone",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "8443ecc4dd9d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8443ecc4dd9ds",
+            "text": "Adidas' sustainability strategy extends well beyond product design. The company has made significant investments in IT systems capable of managing supply chain data across its global operations. Under its Own the Game strategy, announced in 2021, Adidas committed to investing more than €1 billion in digital systems by 2025 while hiring over 1,000 IT professionals. This initiative represents more than an expansion of online sales — it reflects the company's transformation into a digitally driven retail business.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "49c219747526",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "49c219747526s",
+            "text": "\"Manually reviewing five million certification documents would reportedly take a single person approximately 19 years.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e0936d69c87f",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e0936d69c87fs",
+            "text": "Inside TrusTrace",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "89ce4ea26a0a",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "89ce4ea26a0as",
+            "text": "At the heart of this strategy is TrusTrace, a Swedish supply chain traceability platform. Designed to build trust in product authenticity and sustainability, TrusTrace integrates supply chain information from raw materials and yarn to fabric production, dyeing, and garment manufacturing. It also links environmental certifications — including OEKO-TEX and the Global Recycled Standard (GRS) — to purchase orders (POs), creating a unified record of compliance.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "921b0692e960",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "921b0692e960s",
+            "text": "Most certification documents, which traditionally exist as PDFs or spreadsheets, are automatically classified using OCR and AI. The system extracts key information, categorizes document types, validates their contents, links them to existing enterprise systems, and verifies certificate authenticity in real time.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c814b071e431",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c814b071e431s",
+            "text": "One of the platform's most valuable capabilities is verifying both certificate authenticity and quantity reconciliation. AI continuously audits whether the quantity of environmentally certified fabric entering the supply chain matches the quantity of finished products leaving it. Its Certified Material Compliance (CMC) module tracks and verifies in real time whether specific fabrics and materials are genuinely certified and environmentally compliant. In simple terms, it creates a data-backed record proving both the composition of a garment and the origin of its materials.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "ab26801ae3fa",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "ab26801ae3fas",
+            "text": "Within just four months of deployment, Adidas had used the system to track more than one million transactions spanning over 10,000 materials and product styles across 8,000 facilities. Today, it processes millions of data transactions every month. By comparison, manually reviewing five million certification documents would reportedly take a single person approximately 19 years. In this context, AI-powered automation is no longer optional — it is essential.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "d66b143bb76d",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d66b143bb76ds",
+            "text": "The circular playbook",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "2c9c309a6533",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "2c9c309a6533s",
+            "text": "Adidas' circular economy strategy is equally comprehensive. Its product development is built around three complementary principles: Reuse, maximizing the reuse of waste materials; Circular Design, designing products with future regeneration and recyclability in mind; and Regenerative Materials, incorporating biodegradable materials and sustainably farmed resources.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f649d392e7d9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f649d392e7d9s",
+            "text": "The company also established ambitious sustainability targets, including using 100% recycled polyester by 2024 and ensuring that 90% of its products meet defined sustainability standards by 2025.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "dcea7c25c3d2",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "dcea7c25c3d2s",
+            "text": "\"Competitive advantage in the fashion industry is likely to depend not only on design excellence but also on the quality of supply chain data.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bbc713c57d89",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bbc713c57d89s",
+            "text": "As the Digital Product Passport becomes mandatory in 2027, companies will be required to disclose production information and environmental impact data with unprecedented transparency. In the years ahead, competitive advantage in the fashion industry is likely to depend not only on design excellence but also on the quality of supply chain data. Adidas' approach provides one of the most practical and instructive models for companies preparing for the DPP era.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "2d4e4b861617",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "2d4e4b861617s",
+            "text": "약속에서 증거로",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "19e00cd70a42",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "19e00cd70a42s",
+            "text": "2027년 유럽에서 시행되는 DPP(Digital Product Passport, 디지털 제품여권)는 지속가능성을 '선언'이 아니라 '데이터'로 증명해야 하는 시대를 열었다. 과거에는 기업이 ESG 경영을 선언하고 환경보호 정책을 추진하는 수준이었다면, 이제는 제품 단위에서 환경과 인간에게 안전한지를 데이터로 입증해야 한다. 젊은 소비자들 중심으로 폐기물 제로, 환경보호, 노동윤리 등 ESG 가치를 실천하는 기업의 제품을 선호하는 경향도 커지고 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "cf5d526c80e4",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cf5d526c80e4s",
+            "text": "제로 웨이스트를 위한 디자인",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "60123622b803",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "60123622b803s",
+            "text": "이 변화 속에서 아디다스의 행보는 주목할 만하다. 대표적인 사례가 'Futurecraft.Loop' 러닝화이다. 이 제품은 100% 재활용 가능한 열가소성 폴리우레탄(TPU) 단일 소재로 제작되었으며 접착제를 사용하지 않는다. 일반 운동화는 다양한 소재가 사용돼 분리재활용이 어렵지만, 이 신발은 분쇄와 용융 과정을 거쳐 다시 새로운 신발로 재탄생할 수 있다. 말 그대로 '폐기물 제로'를 목표로 한 설계이다. 또한, 해안에서 수거한 플라스틱 폐기물을 활용한 '울트라 부스트 팔리'는 한 켤레당 평균 11개의 플라스틱 병을 재활용하고 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "7507309a5741",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "7507309a5741s",
+            "text": "Own the Game: 디지털 인프라",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5ac42bfeed7c",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5ac42bfeed7cs",
+            "text": "아디다스의 전략은 제품 개발에만 머물지 않는다. 공급망 전반의 데이터를 관리하는 IT 시스템 구축에도 적극 투자하고 있다. 2021년 발표한 'Own the Game' 전략에 의하면 2025년까지 10억 유로 이상을 시스템에 투자하고 1,000명 이상의 IT 인력을 채용한다. 이는 단순히 온라인 판매 확대가 아니라 디지털 리테일 기업으로의 대전환을 의미한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bbb158d2bcfc",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bbb158d2bcfcs",
+            "text": "\"수작업으로 500만 건의 인증서를 한 사람이 처리하려면 약 19년이 걸린다고 알려져 있다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b803febbfff1",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b803febbfff1s",
+            "text": "트러스트레이스 들여다보기",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "d1614410cc86",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d1614410cc86s",
+            "text": "이 전략에서 핵심 기술은 스웨덴의 공급망 추적솔루션 'Trustrace'이다. 믿을 수 있는 제품을 만들기 위해 인증서를 추적하는 이 시스템은 원자재, 원사, 원단, 염색, 봉제까지 공급망 정보를 통합 관리하며 OEKO-Tex, GRS(재활용표준) 등 다양한 친환경 인증서를 구매주문서(PO)와 연결해 저장한다. 대부분 PDF와 엑셀 형태인 문서는 OCR과 AI를 통해 자동으로 분류되고 핵심 정보가 추출된다. AI는 문서 유형 분류, 핵심 정보 추출, 유효성 검사, 기존 시스템의 데이터 연결까지 수행하며 인증서 진위를 실시간으로 검증한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c6c9cc9dcc48",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c6c9cc9dcc48s",
+            "text": "특히 인증서 진위 검증과 물량 대조 기능이 핵심이다. AI는 친환경 인증을 받아 입고된 원단양과 출고된 제품양이 일치하는지 실시간 감사한다. CMC(Certified material compliance) 모듈은 특정 원단과 소재가 정말 '친환경'인지, '인증받은' 것인지를 AI가 실시간으로 추적하고 증명하는 시스템이다. 쉽게 말해 옷의 성분과 출처를 데이터로 증명하는 시스템이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9844343871ab",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9844343871abs",
+            "text": "아디다스는 이 시스템 도입 4개월 만에 8,000개 시설에서 1만여종 소재와 스타일에 걸쳐 100만건 이상의 거래를 추적했으며, 현재 매달 수백만건의 데이터 거래를 기록하고 있다. 수작업으로 500만 건의 인증서를 한 사람이 처리하려면 약 19년이 걸린다고 알려져 있다. 따라서 AI 자동화는 선택이 아니라 필수다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "851895bf5489",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "851895bf5489s",
+            "text": "순환 경제 전략",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9ddcbfb84db5",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9ddcbfb84db5s",
+            "text": "아디다스의 순환경제 전략도 명확하다. 재활용 루프(Reuse, 폐기물 재사용), 순환 루프(Circular Design, 재탄생을 고려한 설계), 재생 루프(Regenerative Materials, 생분해 소재 및 친환경 농법 활용)를 중심으로 제품을 설계하고 있으며, 2024년에는100% 재활용 폴리에스터 사용, 2025년에는 90%의 제품이 지속가능성 기준을 충족한다는 목표를 세웠다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "042ec14372d6",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "042ec14372d6s",
+            "text": "\"패션 산업의 경쟁력은 디자인만이 아니라 공급망의 데이터의 품질이 될 가능성이 높다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b6e80da4161d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b6e80da4161ds",
+            "text": "2027년 DPP 시대가 본격화되면 기업은 제품의 생산정보와 환경 영향 정보를 투명하게 공개해야 한다. 앞으로 패션 산업의 경쟁력은 디자인만이 아니라 공급망의 데이터의 품질이 될 가능성이 높다. 아디다스의 사례는 DPP시대를 준비하는 기업들에게 가장 현실적인 참고 모델 가운데 하나라고 할 수 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0691e95e7782",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0691e95e7782s",
+            "text": "\"패션 산업의 경쟁력은 디자인의 우수성뿐 아니라 공급망 데이터의 품질에도 달려 있을 것이다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "56555b4e845e",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "56555b4e845es",
+            "text": "2027년 디지털 제품 여권이 의무화되면, 기업은 생산 정보와 환경 영향 데이터를 이전과는 비교할 수 없을 만큼 투명하게 공개해야 한다. 앞으로 패션 산업의 경쟁력은 디자인의 우수성뿐 아니라 공급망 데이터의 품질에도 달려 있을 것이다. 아디다스의 접근 방식은 DPP 시대를 준비하는 기업들에게 가장 실용적이고 시사하는 바가 큰 모델 중 하나를 제시한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "Futurecraft.Loop is built from a single recyclable material — designed to be ground down and remade into a new pair.",
+    "heroCaptionKo": "퓨처크래프트 루프는 단일 재활용 소재로 제작되어, 분쇄 후 새 신발로 다시 만들어질 수 있도록 설계됐다.",
+    "excerptEn": "As the EU's DPP mandate approaches, Adidas offers one of the fashion industry's most practical models for turning sustainability claims into verifiable data.",
+    "excerptKo": "EU의 DPP 의무화가 다가오는 가운데, 아디다스는 지속가능성 주장을 검증 가능한 데이터로 전환하는 가장 실질적인 모델 중 하나를 보여준다.",
+    "referencesEn": [
+      "1. Adidas — Own the Game strategy, 2021.",
+      "2. TrusTrace — supply chain traceability platform documentation.",
+      "3. European Commission — Digital Product Passport (Ecodesign for Sustainable Products Regulation)."
+    ],
+    "referencesKo": [
+      "1. 아디다스 — Own the Game 전략, 2021.",
+      "2. 트러스트레이스 — 공급망 추적 플랫폼 문서.",
+      "3. 유럽연합 집행위원회 — 디지털 제품 여권(지속가능 제품 생태설계 규정)."
+    ]
+  },
+  {
+    "slug": "can-ai-powered-d2c-k-fashion-global-breakthrough",
+    "titleEn": "Can AI-Powered D2C Become K-Fashion's Breakthrough to the Global Market?",
+    "titleKo": "AI 기반 D2C, K패션의 글로벌 돌파구 될까",
+    "category": "Luxury & Brand Strategy",
+    "publishedAt": "2025-12-04",
+    "readingTimeMinutes": 6,
+    "featuredImage": "cosmetics.png",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "9341ea2e550f",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9341ea2e550fs",
+            "text": "The Korean Wave's missing piece",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "779466b91768",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "779466b91768s",
+            "text": "The global success of K-culture and K-beauty has raised expectations that K-fashion could also establish a strong international presence by building on the cultural appeal of the Korean Wave. The reality, however, is far more challenging. While Korea's fashion industry is recognized for its sophisticated design sensibility and ability to respond quickly to emerging trends, it has yet to build the global brand power and distribution infrastructure needed to achieve a comparable level of international influence.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c09872f06d6c",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c09872f06d6cs",
+            "text": "Most Korean fashion brands continue to rely on intermediary sales channels such as department stores, select shops, and online marketplaces. Although these channels generate sales, they also own the customer data. Brands can see what they sell, but they rarely know who purchased their products, why they made those purchases, or how they came to purchase them. In this environment, the Direct-to-Consumer (D2C) strategy that fueled the success of K-culture and K-beauty may offer K-fashion a realistic path toward global growth.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "6c6f01cac6d1",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "6c6f01cac6d1s",
+            "text": "From SPA to AI-powered D2C",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "ba1f6c43e75e",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "ba1f6c43e75es",
+            "text": "The roots of D2C in fashion can be traced back to pioneering SPA brands such as GAP, Zara, and UNIQLO. At the time, D2C primarily focused on shortening distribution channels and achieving economies of scale. Today, however, D2C e-commerce is about far more than reducing distribution costs. It enables brands to connect directly with consumers through data and digital technologies, transforming customer relationships into long-term business assets.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b4dfe4a19dbb",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b4dfe4a19dbbs",
+            "text": "When combined with AI, the D2C model evolves even further. AI-powered D2C continuously analyzes customer preferences and behavior in real time, enabling brands to deliver personalized products and experiences. This data-driven approach may prove to be one of the most practical strategies for helping K-fashion strengthen its global competitiveness. Two companies exemplify the potential of this model: Glossier and SKIMS.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f8dd635150f3",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f8dd635150f3s",
+            "text": "Glossier: feedback as blueprint",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "7951519e2a9c",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "7951519e2a9cs",
+            "text": "Founded in 2014, Glossier grew out of founder Emily Weiss's beauty blog, Into the Gloss. Guided by the philosophy that \"the brand that turns customer feedback into data the fastest will lead the market,\" Weiss analyzed blog comments and product reviews to shape product development. Packaging, formulations, and color palettes were continuously refined based on customer input, making consumer feedback the blueprint for product innovation.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "34f20ecc8e55",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "34f20ecc8e55s",
+            "text": "Glossier has long described itself as a technology company as much as a beauty brand. Built on AWS cloud infrastructure, it developed an integrated platform that revealed visitors who first engaged with its blog were significantly more likely to make purchases than those who visited only its online store. By connecting customer data across both channels, Glossier was able to identify which content influenced purchasing behavior and use those insights to power personalized marketing. In essence, it built a data-driven D2C model that connected customer insights across the entire value chain — from product planning to marketing.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "650ed3df462d",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "650ed3df462ds",
+            "text": "\"The brand that turns customer feedback into data the fastest will lead the market.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9f4f80a8769f",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9f4f80a8769fs",
+            "text": "SKIMS: data at every layer",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "98a5bf4b4a40",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "98a5bf4b4a40s",
+            "text": "SKIMS, the shapewear brand launched by Kim Kardashian in 2019, represents the next evolution of AI-powered D2C. The company continuously collects customer behavior data — including purchase history, shopping cart activity, and search behavior — to automatically segment customers and personalize marketing campaigns. Data generated across multiple systems is consolidated into a unified platform, allowing SKIMS to monitor marketing performance, Customer Acquisition Cost (CAC), and Customer Lifetime Value (LTV) in real time.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "e55f63693f1d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e55f63693f1ds",
+            "text": "Machine learning further enhances these capabilities by forecasting demand for specific colors and sizes while recommending the products most relevant to individual customers. Its AI Fit solution analyzes just two customer photos to estimate body measurements and recommend the optimal size. The result is lower return rates and higher customer satisfaction.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a827cb499c49",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a827cb499c49s",
+            "text": "What K-fashion needs next",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "9cf29f6bc39f",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9cf29f6bc39fs",
+            "text": "If the SPA model was built on distribution efficiency and economies of scale, AI-powered D2C creates an economy driven by data. In the future, competitive advantage in fashion will depend on how deeply brands understand their customers. Rather than simply selling products, fashion companies must evolve into organizations that design and communicate alongside their customers. At the center of this transformation are AI and data. As this transformation takes shape, K-fashion has the opportunity to grow into a globally influential industry alongside K-pop and K-beauty.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "052b43824a58",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "052b43824a58s",
+            "text": "\"Rather than simply selling products, fashion companies must evolve into organizations that design and communicate alongside their customers.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "a26c185bb3c9",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a26c185bb3c9s",
+            "text": "한류가 채우지 못한 조각",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "27445c0130f4",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "27445c0130f4s",
+            "text": "K컬처와 K뷰티의 성공을 보며 K패션 역시 '한류'의 문화 감성을 바탕으로 글로벌 시장에서 성장할 수 있을지 기대하게 된다. 하지만 현실은 녹록치 않다. 한국 패션 산업은 뛰어난 디자인 감도와 빠른 트렌드 대응력을 갖추고 있지만, 정작 글로벌 브랜드 파워와 유통 시스템의 부족으로 세계 시장에서 존재감을 충분히 키우지 못하고 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b0ae43f66925",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b0ae43f66925s",
+            "text": "대부분의 브랜드는 백화점, 편집숍, 온라인몰 등 중간 유통망에 의존한다. 제품은 팔리지만 고객 데이터는 플랫폼이 가져간다. 기업은 매출은 확인할 수 있지만, 누가, 왜, 어떻게 구매했는지는 알기 어렵다. 이런 현실에서 K컬처와 K뷰티의 성공 동력이 되었던 D2C(Direct to Consumer) 전략은 K패션의 새로운 돌파구가 될 수 있을까.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "3422369e5016",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "3422369e5016s",
+            "text": "SPA에서 AI 기반 D2C로",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "747c595683e9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "747c595683e9s",
+            "text": "패션 산업에서 D2C의 뿌리는 한때 혁신의 아이콘이던 갭(GAP), 자라(ZARA), 유니클로(UNIQLO) 같은 SPA 브랜드로부터 시작됐다. 당시 D2C는 유통 단계를 줄이고 규모의 경제를 실현하는 전략이었다. 그러나 오늘날 D2C 이커머스는 단순히 유통 마진을 절감하는 개념이 아니다. 데이터와 IT기술을 기반으로 고객과 직접 연결되고, 그 관계 자체를 브랜드 자산으로 만드는 구조로 진화하고 있다. 여기에 AI가 결합한 AI 기반 D2C 모델은 고객의 취향과 행동을 실시간으로 분석해 개인화된 제품과 경험을 제공한다. 이 모델이야말로 K패션이 글로벌 경쟁력을 확보할 수 있는 현실적인 돌파구일 수 있다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "11916d7e2c58",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "11916d7e2c58s",
+            "text": "대표적인 성공 사례가 글로시에(Glossier)와 스킴스(SKIMS)다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "776b1b480c5f",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "776b1b480c5fs",
+            "text": "글로시에: 피드백이 곧 청사진",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "151a9d55b28b",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "151a9d55b28bs",
+            "text": "글로시에는 2014년 창업자 에밀리 와이스가 운영하던 뷰티 블로그 'Into the Gloss'에서 출발했다. 그는 \"고객의 목소리를 가장 빠르게 데이터화하는 브랜드가 시장을 주도한다.\"라는 철학 아래 댓글과 리뷰를 분석해 제품 기획에 반영했다. 화장품의 포장, 성분, 색상은 고객이 의견을 바탕으로 지속적으로 개선되었고 고객의 목소리가 곧 제품 혁신의 설계도가 되었다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f29cbae606f7",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f29cbae606f7s",
+            "text": "글로시에는 '테크 회사'라고 정의하며 AWS 클라우드 기반의 통합 시스템을 구축했다. 블로그를 본 사용자가 쇼핑몰에 왔을 경우가 쇼핑몰만 방문한 사용자보다 구매 확률이 높다는 것을 발견했다. 여기에서 착안해 온라인몰과 블로그에서 발생하는 고객 데이터를 하나로 연결해서 어떤 콘텐츠를 본 고객이 실제 구매를 하는지 분석했고 이를 바탕으로 개인화 마케팅을 수행했다. 즉, 고객 데이터를 제품 기획부터 마케팅까지 연결하는데 데이터 기반 D2C 모델을 구축한 것이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0a20cb18491f",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0a20cb18491fs",
+            "text": "\"고객의 목소리를 가장 빠르게 데이터화하는 브랜드가 시장을 주도한다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "58ee4209ffcb",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "58ee4209ffcbs",
+            "text": "스킴스: 모든 층위의 데이터",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "484353a16d1b",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "484353a16d1bs",
+            "text": "스킴스(SKIMS)는 킴 카다시안이 2019년 론칭한 보정속옷 브랜드로 AI 기반 D2C 2.0의 대표주자로 꼽힌다. 구매 이력, 장바구니, 검색 기록 등 고객 행동 데이터를 실시간으로 수집해 고객을 세분화하고 개인화 마케팅을 자동으로 수행한다. 또한 여러 시스템에서 생성되는 데이터를 하나의 데이터 플랫폼으로 통합해 마케팅 성과와 고객 획득 비용(CAC), 고객 생애가치(LTV)를 실시간으로 분석한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "a1219f7d62f9",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a1219f7d62f9s",
+            "text": "여기에 머신러닝이 더해지면 AI는 어떤 색상과 사이즈의 제품을 얼마나 생산해야 하는지 예측하고, 고객에게 가장 적합한 상품을 추천한다. AI 핏(Fit) 솔루션은 고객이 사진 두 장만 업로드하면 신체 치수를 분석해 최적의 사이즈를 제안한다. 그 결과 반품률은 낮아지고 고객 만족도는 높아진다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "cbc8d8986cee",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cbc8d8986cees",
+            "text": "K패션에 필요한 다음 단계",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b4d78060035d",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b4d78060035ds",
+            "text": "SPA가 '유통 직거래'와 '규모의 경제'였다면, AI 기반 D2C는 '데이터의 경제'를 만든다. 이제 패션 산업의 경쟁력은 고객을 얼마나 깊이 이해하느냐에 달려있다. 브랜드는 단순히 상품을 판매하는 기업이 아니라 고객과 함께 디자인하고 소통하는 기업으로 진화해야 한다. 그 중심에는 AI와 데이터가 있다. 이 러한 전환이 이루어질때 K-패션도 K-팝과 K-뷰티처럼 독자적인 글로벌 산업으로 성장할 수 있을 것이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "40ae38f40535",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "40ae38f40535s",
+            "text": "\"패션 기업은 단순히 제품을 판매하는 것을 넘어, 고객과 함께 디자인하고 소통하는 조직으로 진화해야 한다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "Reading performance dashboards alongside the collection — the new discipline behind D2C growth.",
+    "heroCaptionKo": "컬렉션 옆에서 성과 대시보드를 함께 읽는 것 — D2C 성장을 뒷받침하는 새로운 업무 방식이다.",
+    "excerptEn": "Glossier and SKIMS show what a data-driven, direct relationship with customers can do — and what K-fashion still needs to build.",
+    "excerptKo": "글로시에와 스킴스는 데이터 기반의 직접적인 고객 관계가 무엇을 만들어낼 수 있는지 보여준다 — 그리고 K패션이 아직 갖추지 못한 것이 무엇인지도.",
+    "referencesEn": [
+      "1. Glossier — AWS, Segment CDP, and integrated real-time POS.",
+      "2. SKIMS — Shopify, Klaviyo, Snowflake, Looker, and AI Fit sizing."
+    ],
+    "referencesKo": [
+      "1. 글로시에 — AWS, 세그먼트(CDP), 통합 실시간 POS.",
+      "2. 스킴스 — Shopify, Klaviyo, Snowflake, Looker, AI Fit 사이징."
+    ]
+  },
+  {
+    "slug": "tiktok-discovery-commerce-invisible-ai-infrastructure",
+    "titleEn": "TikTok's Discovery Commerce and the Power of Invisible AI Infrastructure",
+    "titleKo": "틱톡숍과 AI 인프라의 힘",
+    "category": "Cloud Service",
+    "publishedAt": "2026-02-06",
+    "readingTimeMinutes": 6,
+    "featuredImage": "tiktok scrolling.png",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "0953d7f7206e",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0953d7f7206es",
+            "text": "The rise of Discovery Commerce",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "7d15acc53fb2",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "7d15acc53fb2s",
+            "text": "\"When all you see is what you love, how could it not be fun?\" The slogan from TikTok's advertising campaign captures the essence of its AI-powered recommendation engine. In September 2023, TikTok expanded that capability with the launch of TikTok Shop, introducing a new shopping paradigm known as Discovery Commerce. Rather than searching for products directly, users discover items unexpectedly while scrolling. As entertainment seamlessly evolves into purchasing, TikTok has become more than a social platform — it has reshaped the entire consumer journey.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "d99ec34492c1",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d99ec34492c1s",
+            "text": "TikTok Shop generated approximately US$33.2 billion (KRW 48 trillion) in gross merchandise value (GMV) in 2024 and is projected to surpass US$66 billion (KRW 96 trillion) in 2025. Across its 1.6 billion global users, including 170 million in the United States, consumers are embracing a new shopping experience in which products are discovered unexpectedly while scrolling through content. Live shopping hosted by creators transforms products into engaging entertainment, while shoppers become creators themselves by sharing reviews under hashtags such as #TikTokMadeMeBuyIt, fueling another cycle of consumer engagement.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f623bb53f5be",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f623bb53f5bes",
+            "text": "Project Texas and data sovereignty",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "591341ea82e3",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "591341ea82e3s",
+            "text": "Behind this experience lies a powerful AI infrastructure. At Oracle AI World, Oracle introduced Project Texas, offering a glimpse into the infrastructure that supports TikTok's recommendation engine. After facing the possibility of a U.S. ban in 2020 over concerns surrounding data privacy and national security, TikTok partnered with Oracle to migrate U.S. user data into a dedicated Oracle Cloud region. This move addressed data sovereignty and security concerns while providing a stable foundation for operating within the U.S. market.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "b2c9ffb9271b",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b2c9ffb9271bs",
+            "text": "\"The moment a user taps 'Like,' TikTok's AI is already calculating which video should appear next.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bf7dfb95f7fe",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bf7dfb95f7fes",
+            "text": "The 400 Gbps highway",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "984fcb475531",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "984fcb475531s",
+            "text": "Securely storing data, however, is only part of the equation. To analyze the real-time behavioral data generated by hundreds of millions of users and instantly deliver AI-powered recommendations, TikTok also requires ultra-high-speed networking and GPU-based AI infrastructure.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bcf16ace6284",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bcf16ace6284s",
+            "text": "Understanding the preferences of more than 150 million users requires collecting enormous volumes of real-time behavioral signals — including clicks, swipes, comments, and watch time — alongside the continuous stream of video metadata generated every second. To support this workload, TikTok connects edge data centers to Oracle Cloud's central AI training region through a 400 Gbps FastConnect dedicated network. The company also reduced the number of network hops from data collection to processing, minimizing latency across the system.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bdecf7c29e3e",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bdecf7c29e3es",
+            "text": "The scale of this infrastructure is remarkable. A 400 Gbps connection delivers substantially greater bandwidth than both a typical 1 Gbps home internet connection and many competing 100 Gbps dedicated enterprise networks. Data transmitted at these extraordinary speeds is immediately available for AI training and inference. By combining ultra-high-speed networking with GPU-powered AI infrastructure, the platform can deliver hyper-personalized recommendations in as little as 0.1 seconds.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "113f50ccbd1c",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "113f50ccbd1cs",
+            "text": "Inside the GPU superclusters",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "6e6ca5c185cc",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "6e6ca5c185ccs",
+            "text": "Equally impressive is the efficiency of TikTok's AI computing architecture. The platform leverages Oracle Cloud's RoCE (RDMA over Converged Ethernet)-based GPU superclusters to maximize AI inference performance. Originally developed to accelerate Oracle database workloads, RDMA technology has evolved into a core component of modern AI infrastructure. Thousands of GPUs exchange data directly through Direct Memory Access (DMA) without passing through CPUs or operating systems, enabling AI models to train and perform inference at extraordinary speed. Like high-performance sports cars racing down a traffic-free 400 Gbps highway, the system analyzes user preferences almost instantaneously and recommends content with the highest likelihood of driving engagement and purchases.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "5846b6b96801",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5846b6b96801s",
+            "text": "TikTok's success is not simply a triumph of recommendation algorithms. It is a triumph of engineering. While users immerse themselves in shopping experiences, 400 Gbps FastConnect serves as the platform's digital expressway, and RoCE-powered GPU clusters continuously perform real-time AI inference behind the scenes. In the end, Discovery Commerce is made possible by infrastructure that remains almost entirely invisible to the user.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c8c5e7fd42af",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c8c5e7fd42afs",
+            "text": "\"In the age of AI, infrastructure is just as important as content.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "6732e8efd93c",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "6732e8efd93cs",
+            "text": "The lesson for Korean fashion",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0c4975fd824f",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0c4975fd824fs",
+            "text": "The lesson for Korea's fashion industry is equally clear. Trend-driven products and engaging content alone are no longer enough to compete on the global stage. Sustainable competitive advantage will depend on AI infrastructure capable of processing global-scale traffic while uncovering the hidden preferences of consumers around the world. In the age of AI, infrastructure is just as important as content.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "838dac6ef0ce",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "838dac6ef0ces",
+            "text": "디스커버리 커머스의 부상",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "fb2aabc3978f",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "fb2aabc3978fs",
+            "text": "\"좋아하는 것만 쫘악 보여주니까 재미가 없을 수가 없다.\" 틱톡 광고처럼 AI 개인화 추천의 정점에 있는 틱톡은 2023년 9월 Tiktok shop(틱톡 숍)을 출시하며 'Discovery Commerce(발견형 커머스)'라는 새로운 쇼핑 패러다임을 열었다. 검색해서 상품을 찾는 것이 아니라 콘텐츠를 보다가 자연스럽게 상품을 발견하고 구매하는 방식이다. 보고 즐기는 콘텐츠가 구매로 이어지면서 틱톡은 단순한 플랫폼을 넘어 소비의 흐름 자체를 재편하는 거대한 생태계가 되었다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "f7eb0d5bfa06",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f7eb0d5bfa06s",
+            "text": "틱톡숍은 2024년 약 332억 달러(약 48조원)의 거래액을 기록했고, 2025년에는 약 660억 달러(약 96조원)를 넘어설 것으로 전망된다. 전세계 16억명의 사용자(미국내 1억 7천만명)는 스크롤을 내리다가 우연히 눈길을 사로잡고 마음에 드는 제품을 '발견'하고 구매하는 새로운 쇼핑 경험을 하고 있다. 크리에이터의 라이브 쇼핑은 상품을 매력적인 콘텐츠로 바꾸고, 구매자는 다시 크리에이터가 되어 \"틱톡 보고 샀는데 진짜 좋아 (#TikTokMadeMeBuyIt)\" 같은 후기를 남기며 또 다른 소비를 만들어 낸다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "457c581d1a34",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "457c581d1a34s",
+            "text": "프로젝트 텍사스와 데이터 주권",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "946bffdb05ba",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "946bffdb05bas",
+            "text": "이 경험 뒤에는 강력한 AI 인프라가 숨어 있다. 최근 Oracle AI World에서 소개된 프로젝트 텍사스는 틱톡의 추천 서비스를 뒷받침하는 핵심 AI 인프라를 보여준다. 2020년 개인정보 유출과 국가 안보 논란으로 미국 내 사용 금지 위기를 맞았던 틱톡은 Oracle과 협력해 미국 사용자 데이터를 전용(Dedicated Region)으로 이전했다. 이를 통해 데이터 주권 문제과 보안 문제를 해결하고 미국 시장에서 서비스를 안정적으로 운영할 수 있는 기반을 마련했다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "17107249bb71",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "17107249bb71s",
+            "text": "\"사용자가 좋아요를 누르는 순간, AI는 이미 다음 영상을 계산하고 있다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "bacbd030c731",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "bacbd030c731s",
+            "text": "400Gbps 고속도로",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "cea577ecadf1",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cea577ecadf1s",
+            "text": "이처럼 데이터를 안전하게 저장하는 것만으로는 충분하지 않다. 수억 명의 사용자 행동 데이터를 실시간으로 분석하고 AI가 즉시 추천하기 위해서는 초고속 네트워크와 GPU 기반 AI 인프라가 함께 필요하다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "3f4f315f5c13",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "3f4f315f5c13s",
+            "text": "특히 1억 5천만 명이 넘는 사용자의 취향을 분석하려면 클릭, 스와이프, 댓글, 시청 시간과 같은 실시간 행동 로그 데이터와 매초 쏟아지는 영상 메타데이터를 수집해야 한다. 틱톡은 이를 위해 엣지 데이터센터에서 Oracle Cloud 중앙 AI 학습 리전을 400Gbps FastConnect 전용 네트워크로 연결했다. 또한 데이터 이동 단계(Hop)을 두 단계로 줄여 지연 시간을 최소화했다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "c31f64fb4e63",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "c31f64fb4e63s",
+            "text": "400Gbps는 일반 가정용 인터넷(1Gbps)은 물론, 경쟁사의 100 Gbps 전용선보다도 훨씬 높은 대역폭이다. 이렇게 빛의 속도로 전달된 데이터는 즉시 AI 학습과 추론에 활용되며, 사용자가 좋아요를 누르는 순간, AI는 이미 다음 영상을 계산하고 있다. 초고속 네트워크와 AI 인프라가 결합되면서 0.1초만에 맞춤 영상을 추천하는 초개인화 경험이 가능해진 것이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0095d57031bf",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0095d57031bfs",
+            "text": "GPU 슈퍼클러스터 들여다보기",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "0dda62e5e101",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "0dda62e5e101s",
+            "text": "더 놀라운 것은 AI 연산 효율이다. 틱톡은 Oracle Cloud가 제공하는 RoCE(RDMA over Ethernet) 기반 GPU 수퍼클러스터를 활용해 AI 추론 성능을 극대화했다. 과거 오라클 DB 가속에 쓰이던 RDMA 기술은 이제 AI GPU 가속의 핵심으로 진화했다. 수천개 GPU는 CPU와 운영체제를 거치지 않고 메모리 간 직접 데이터를 교환(Direct Memory Access)하며 초고속으로 AI 모델을 학습하고 추론한다. 마치 신호등 없는 400Gbps 고속도로 위를 스포츠카(GPU)가 질주하듯, AI 는 사용자의 취향을 순간적으로 분석하고 구매 가능성이 높은 콘텐츠를 추천한다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "8d8503ede24b",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8d8503ede24bs",
+            "text": "틱톡의 성공은 단순히 뛰어난 알고리즘의 결과가 아니다. 오히려 치밀하게 설계된 엔지니어링의 승리다. 사용자가 쇼핑에 몰입하는 동안 400 Gbps Fast Connect가 데이터 고속도로를 만들고 RoCE 기반 GPU 클러스터가 실시간 AI 추론을 수행한다. Discovery Commerce는 결국 보이지 않는 인프라 위에서 완성된다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "4e8d15e455dc",
+        "style": "blockquote",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "4e8d15e455dcs",
+            "text": "\"AI 시대에는 콘텐츠 뿐 아니라 인프라 역시 중요한 경쟁력이다.\"",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "373b485d60c1",
+        "style": "h2",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "373b485d60c1s",
+            "text": "한국 패션 산업이 얻는 교훈",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_type": "block",
+        "_key": "68607fcf5f91",
+        "style": "normal",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "68607fcf5f91s",
+            "text": "한국 패션 산업이 배워야할 교훈도 명확하다. 트렌디한 상품과 재미있는 콘텐츠만으로는 글로벌 시장에서 경쟁할 수 없다. 세계적인 규모의 트래픽을 안정적으로 처리하고 전세계 소비자의 숨은 취향까지 찾아낼 수 있는 AI 인프라가 뒷받침될 때 비로소 글로벌 경쟁력을 갖춘 플랫폼으로 성장할 수 있다. AI 시대에는 콘텐츠 뿐 아니라 인프라 역시 중요한 경쟁력이다.",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "heroCaptionEn": "A shoppable outfit surfaces mid-scroll — the moment Discovery Commerce replaces the search bar.",
+    "heroCaptionKo": "스크롤 중 등장하는 쇼핑 가능한 코디 — 디스커버리 커머스가 검색창을 대체하는 순간이다.",
+    "excerptEn": "Behind every hyper-personalized recommendation is a 400 Gbps network and a GPU supercluster the shopper never sees.",
+    "excerptKo": "모든 초개인화 추천 뒤에는 쇼핑객이 결코 보지 못하는 400Gbps 네트워크와 GPU 슈퍼클러스터가 있다.",
+    "referencesEn": [
+      "1. Oracle AI World — Project Texas infrastructure overview.",
+      "2. TikTok Shop — gross merchandise value figures, 2024–2025."
+    ],
+    "referencesKo": [
+      "1. 오라클 AI 월드 — 프로젝트 텍사스 인프라 개요.",
+      "2. 틱톡숍 — 2024~2025년 총거래액(GMV) 데이터."
+    ]
+  },
+  {
+    "slug": "news-without-ai-its-becoming-hard-to-imagine",
+    "titleEn": "News Without AI? It's Becoming Hard to Imagine",
+    "titleKo": "AI 없는 뉴스, 이제 상상할 수 없다",
+    "category": "AI & Future",
+    "publishedAt": "2025-08-08",
+    "readingTimeMinutes": 5,
+    "featuredImage": "figure helix robots.png",
+    "excerptEn": "These days, it can feel as though nothing makes the news unless artificial intelligence is part of it.",
+    "excerptKo": "최근 우리는 '인공지능(AI)'이 빠지면 뉴스가 되지 않는 시대를 살고 있는 듯 하다.",
+    "bodyEn": [
+      {
+        "_type": "block",
+        "_key": "a5e94bbdd46a",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "a5e94bbdd46as",
+            "text": "These days, it can feel as though nothing makes the news unless artificial intelligence is part of it.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "4cbe9b186964",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "4cbe9b186964s",
+            "text": "The transformation is becoming visible even in the art world. Liminal, an exhibition by French artist Pierre Huyghe at the Leeum Museum of Art, features a video work depicting a faceless human figure whose movements and gaze are determined by AI analyzing sensor data in real time. Moving beyond an era of technological reproduction, AI is now creating entirely new experiences at the intersection of emotion, creativity, and artistic aura.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "image",
+        "_key": "68950de98924",
+        "_seedImageFile": "pierre huyghe liminal.png",
+        "alt": "Pierre Huyghe's Liminal installation at Leeum Museum of Art",
+        "caption": "Pierre Huyghe, Liminal, on view at Leeum Museum of Art."
+      },
+      {
+        "_type": "block",
+        "_key": "b5fbcf743e8f",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "b5fbcf743e8fs",
+            "text": "Robotics is advancing just as rapidly. The Helix robot, powered by a Vision-Language-Action (VLA) model, can understand language and recognize objects much like humans do, while multiple robots have demonstrated the ability to work together to organize a kitchen.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "image",
+        "_key": "458b0d7f0588",
+        "_seedImageFile": "figure helix robots.png",
+        "alt": "Two Figure Helix humanoid robots collaborating in a kitchen",
+        "caption": "Figure's Helix robots working together to put away groceries."
+      },
+      {
+        "_type": "block",
+        "_key": "cd95a24b68bf",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "cd95a24b68bfs",
+            "text": "China’s Manus, described as a “second DeepSeek moment,” is similarly demonstrating the emerging potential of AI agents. Without human intervention, it can analyze résumés and identify suitable candidates or produce reports on the New York real estate market, illustrating the emerging possibilities of AI agents.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "d26317fa863e",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "d26317fa863es",
+            "text": "At the center of these developments is the AI platform. At the EMTech AI conference hosted by MIT Technology Review, OpenAI demonstrated an AI agent that completed tasks step by step, seeking human approval at each stage. AI is moving beyond simple automation toward a new model of work built around collaboration between humans and machines.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "97d8c9361900",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "97d8c9361900s",
+            "text": "The beauty industry has been quick to embrace this shift. In April, Estée Lauder partnered with Microsoft to establish an AI Innovation Lab focused on applying generative AI to prestige beauty product development. The company is building an internal chatbot based on Retrieval-Augmented Generation (RAG) that can search corporate data, generate reports for product research and development and marketing strategy, and personalize campaigns. Combined with an Azure AI-powered voice-enabled makeup assistant, these initiatives illustrate how AI platforms are evolving beyond technology deployments to become a core component of business strategy.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "848618d7af30",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "848618d7af30s",
+            "text": "So What Exactly Is an AI Platform?",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "5187906eac94",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "5187906eac94s",
+            "text": "An AI platform is not simply a place to host AI models. It is an integrated environment for building and operating AI models, from data collection and preprocessing to model development, training, and deployment. More broadly, it provides the technological foundation through which businesses can apply AI to their operations and create new forms of value.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "f68d25060ee0",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "f68d25060ee0s",
+            "text": "How Does an AI Platform Differ From a Data Platform?",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "6d73289e6b84",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "6d73289e6b84s",
+            "text": "A data platform is the underlying system for storing, managing, and processing data. Through data warehouses (DW), big data repositories, streaming environments, and other infrastructure, it reliably supplies the information required by AI and analytics systems. An AI platform, by contrast, uses that data to develop and operate AI models, generative AI models, and AI agents.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "582c8341ddd9",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "582c8341ddd9s",
+            "text": "Ultimately, future competitiveness will depend on the seamless integration of these two platforms. The data platform provides a reliable foundation of diverse information, while the AI platform learns from and analyzes that information to create new AI-powered services. Data warehouses, big data repositories, and vector databases supply the underlying data; the AI platform then uses it to build the AI models and agents that businesses need.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "daf473f2f7c7",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "daf473f2f7c7s",
+            "text": "The wave of AI developments we are witnessing today is only the beginning. AI platforms have become a foundational technology shaping this new world. Yet as companies fine-tune their own AI models and seek to embed their own identities into them, the most important ingredient remains data.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "91504615ce9a",
+        "style": "blockquote",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "91504615ce9as",
+            "text": "In the AI era, competitive advantage will not begin with the most impressive AI model. It begins with high-quality data that teaches AI and enables it to grow.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "bodyKo": [
+      {
+        "_type": "block",
+        "_key": "e59fecffc6eb",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "e59fecffc6ebs",
+            "text": "최근 우리는 '인공지능(AI)'이 빠지면 뉴스가 되지 않는 시대를 살고 있는 듯 하다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "9263a8b0a24b",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9263a8b0a24bs",
+            "text": "예술계에서도 변화가 감지된다. 리움미술관에서 전시 중인 프랑스 예술가 피에르 위그(Pierre Huyghe)의 'Liminal'은 얼굴 없는 인간 형태의 조형물이 움직이는 것을 보고 느끼는 영상 작품이다. 얼굴 없는 인간이 움직일때 움직임과 시선은 AI가 실시간 센서 데이터를 분석해서 결정한다. 기술복제 시대의 예술 작품에서 이제 AI는 감성, 창조성, 아우라가 맞닿는 경계 위에서 전혀 새로운 경험을 선사하고 있다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "image",
+        "_key": "7ddc6357e85e",
+        "_seedImageFile": "pierre huyghe liminal.png",
+        "alt": "리움미술관의 피에르 위그 'Liminal' 설치 작품",
+        "caption": "리움미술관에서 전시 중인 피에르 위그의 'Liminal'."
+      },
+      {
+        "_type": "block",
+        "_key": "10f504e355a0",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "10f504e355a0s",
+            "text": "로봇 기술 역시 빠르게 진화하고 있다. 인공지능 VLA 모델(Vision-Language-Action, 시각-언어-행동 모델)을 탑재한 헬릭스(Helix) 로봇은 사람처럼 언어를 이해하고 사물을 인식하며, 여러 대의 로봇이 협력해서 주방을 정리하는 모습을 보여줬다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "image",
+        "_key": "da2a6e66fbc4",
+        "_seedImageFile": "figure helix robots.png",
+        "alt": "주방에서 협력하는 두 대의 피그 헬릭스 휴머노이드 로봇",
+        "caption": "식료품을 정리하기 위해 협력하는 피그의 헬릭스 로봇."
+      },
+      {
+        "_type": "block",
+        "_key": "6d065d9e4742",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "6d065d9e4742s",
+            "text": "'제2의 딥시크 모먼트'라고 불린 중국의 매너스(Manus) 역시 인간의 개입없이 이력서를 분석하고 적합한 인재를 선별하거나 뉴욕 부동산 시장의 리포트를 작성하는 등 AI 에이전트의 새로운 가능성을 보여주고 있다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "9ecace66d956",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "9ecace66d956s",
+            "text": "이 모든 변화의 중심에는 바로 '인공지능 플랫폼(AI Platform)'이 있다. MIT Technology Review가 주최한 EMTech AI 컨퍼런스에서는 오픈 AI의 AI 에이전트가 소개되었는데, 단계별 임무를 수행할 때마다 인간의 승인(상신)을 받으며 업무를 완료하는 모습을 보여주었다. 이제 AI는 단순한 자동화를 넘어 사람과 AI가 협업하는 '미래의 업무 모델'로 진화하고 있다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "ea517dcdfac8",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "ea517dcdfac8s",
+            "text": "화장품 업계도 이 흐름을 놓치지 않았다. 에스티로더는 지난 4월 마이크로소프트와 함께 'AI 이노베이션 Lab'를 설립하고 생성형 AI를 활용해 프레스티지 제품 개발에 나섰다. RAG (Retrieval-Augmented Generation) 기반의 사내 챗봇이 기업 데이터를 검색해 제품 연구개발과 마케팅 전략 보고서를 만들고 캠페인을 개인화하는 체계를 구축하고 있다. 여기에 Azure AI 기반 음성 지원 메이크업 어시스턴트까지 더해지면서 AI 플랫폼은 단순히 기술 도입을 넘어 새로운 비즈니스 전략의 핵심으로 자리 잡고 있다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "615a3a9aa18b",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "615a3a9aa18bs",
+            "text": "인공지능 플랫폼이란 무엇일까?",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "8f1231c2b535",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "8f1231c2b535s",
+            "text": "인공지능 플랫폼은 단지 AI 모델을 올려두는 공간이 아니다. 데이터 수집부터 전처리, 모델 개발, 학습, 배포까지 AI 모델을 구축하고 운영하는 통합 환경이다. 더 나아가 AI를 어떻게 비즈니스에 적용하고 새로운 가치를 창출할 것인가를 실현하는 기술적 기반이다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "876529484418",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "876529484418s",
+            "text": "데이터 플랫폼과는 무엇이 다를까?",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "106151b0e79e",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "106151b0e79es",
+            "text": "데이터 플랫폼은 '데이터를 저장·관리·처리하는 기반 시스템이다. 데이터웨어하우스(DW), 빅데이터 저장소, 스트리밍 처리 환경 등을 통해 AI와 분석 시스템이 활용할 데이터를 안정적으로 제공한다. 반면, AI 플랫폼은 이러한 데이터를 활용해 AI 모델과 생성형 AI 모델, AI 에이전트를 개발하고 운영하는 환경이다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "2cdf7dc03ad1",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "2cdf7dc03ad1s",
+            "text": "결국 미래 경쟁력은 데이터 플랫폼과 AI 플랫폼의 유기적인 결합에서 나온다. 데이터 플랫폼이 다양한 데이터를 안정적으로 제공하면, AI 플랫폼은 이를 학습하고 분석해 새로운 AI 서비스를 만들어낸다. 데이터웨어하우스, 빅데이터 저장소, 벡터 DB 등은 AI 의 기반 데이터를 제공하고 AI 플랫폼은 이를 활용해 기업에 필요한 AI 모델과 AI 에이전트를 구현한다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "086575af8466",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "086575af8466s",
+            "text": "우리가 지금 목도하는 AI 뉴스의 물결은 이제 시작에 불과하다. 인공지능 플랫폼은 새로운 세상을 만들어가는 핵심 기반 기술이 되었으며, 그 위에서 기업만의 AI 모델을 파인튜닝하고 기업 정체성을 반영하기 위해 가장 중요한 것은 결국 '데이터'이다.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "19fd70f4a191",
+        "style": "blockquote",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "19fd70f4a191s",
+            "text": "AI 시대의 경쟁력은 화려한 AI 모델이 아니라, 그 AI를 학습시키고 성장시키는 좋은 데이터에서 시작된다.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "heroCaptionEn": "Figure's Helix robots working together to put away groceries.",
+    "heroCaptionKo": "식료품을 정리하기 위해 협력하는 피그의 헬릭스 로봇.",
+    "referencesEn": [
+      "1. Pierre Huyghe, “Liminal” — Marian Goodman Gallery, Leeum Museum of Art. https://www.mariangoodman.com/news/1074-pierre-huyghe-liminal-leeum-museum-of-art/",
+      "2. “Figure Helix: AI Makes Two Humanoid Robots Work Together to Put Away Groceries” — Yanko Design. https://www.yankodesign.com/2025/02/27/figure-helix-ai-makes-two-humanoid-robots-work-together-to-put-away-groceries/"
+    ],
+    "referencesKo": [
+      "1. 피에르 위그, 'Liminal' — 매리안 굿맨 갤러리, 리움미술관. https://www.mariangoodman.com/news/1074-pierre-huyghe-liminal-leeum-museum-of-art/",
+      "2. 'Figure Helix: AI Makes Two Humanoid Robots Work Together to Put Away Groceries' — Yanko Design. https://www.yankodesign.com/2025/02/27/figure-helix-ai-makes-two-humanoid-robots-work-together-to-put-away-groceries/"
+    ]
+  }
+]
