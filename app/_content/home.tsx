@@ -52,3 +52,81 @@ export default async function HomeContent({ lang }: { lang: Lang }) {
                   {pick(lang, featured.category?.title ?? '', featured.category?.titleKo ?? '').toUpperCase()}
                 </div>
                 <Link href={localeHref(lang, `articles/${featured.slug}`)} style={{ display: 'block' }}>
+                  <div style={{ fontFamily: F.serif, fontSize: 44, lineHeight: 1.14, fontWeight: 600, marginBottom: 20 }}>
+                    {pick(lang, featured.titleEn, featured.titleKo)}
+                  </div>
+                </Link>
+                <div
+                  style={{
+                    fontFamily: F.serif,
+                    fontStyle: 'italic',
+                    fontSize: 18,
+                    lineHeight: 1.6,
+                    color: C.nav78,
+                    marginBottom: 22,
+                    maxWidth: 560,
+                  }}
+                >
+                  {pick(lang, featured.excerptEn ?? '', featured.excerptKo ?? '')}
+                </div>
+                <Link
+                  href={localeHref(lang, `articles/${featured.slug}`)}
+                  style={{ display: 'block', width: '100%', aspectRatio: '16/9', overflow: 'hidden', marginBottom: 20, background: C.borderDark }}
+                >
+                  {heroImg && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={heroImg}
+                      alt={featured.featuredImage?.alt ?? pick(lang, featured.titleEn, featured.titleKo)}
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                    />
+                  )}
+                </Link>
+                <div style={{ fontSize: 13, letterSpacing: '0.06em', color: C.muted60 }}>
+                  {author && (
+                    lang === 'ko'
+                      ? `${author.nameKo} · ${author.roleKo ?? ''} · ${UI.minRead('ko', readingTimeFromWordCount(featured.bodyWordCount))}`
+                      : `By ${author.name} · ${author.role ?? ''} · ${UI.minRead('en', readingTimeFromWordCount(featured.bodyWordCount))}`
+                  )}
+                </div>
+              </>
+            )}
+          </div>
+
+          {/* the visible vertical divider column */}
+          <div style={{ background: C.borderLight }} />
+
+          <div style={{ paddingLeft: 56 }}>
+            <div style={{ fontSize: 11, letterSpacing: '0.14em', color: C.muted62, marginBottom: 20 }}>
+              {pick(lang, UI.latestStories.en, UI.latestStories.ko)}
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column' }}>
+              {latest.map((a, i) => (
+                <ListCard key={a._id} a={a} index={i + 1} lang={lang} last={i === latest.length - 1} />
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Editor's Picks — 3-col grid, 4/3 images */}
+        <div style={{ padding: '36px 0 56px', borderTop: `1px solid ${C.borderLight}` }}>
+          <div style={{ fontSize: 11, letterSpacing: '0.14em', color: C.muted62, marginBottom: 20 }}>
+            {pick(lang, UI.editorsPicks.en, UI.editorsPicks.ko)}
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 40 }}>
+            {picks.map((a) => (
+              <GridCard key={a._id} a={a} lang={lang} ratio="4/3" />
+            ))}
+          </div>
+        </div>
+
+        <EditorTeaser author={author} lang={lang} />
+
+        <Footer
+          copyright={settings.footerCopyright ?? '© 2026 Fashion Tech Intelligence'}
+          tagline={settings.tagline ?? 'Where Fashion, AI & Data Meet'}
+        />
+      </div>
+    </>
+  )
+}
